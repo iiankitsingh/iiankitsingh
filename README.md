@@ -1,16 +1,21 @@
-## Hi there 👋
+# Ankit Singh
 
-<!--
-**iiankitsingh/iiankitsingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Navi Mumbai real-estate practitioner building small, useful AI and
+property tools in public.
 
-Here are some ideas to get you started:
+## Featured
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Agent Cost Guard](https://github.com/iiankitsingh/agent-cost-guard)** —
+  estimate and cap AI agent token cost before a run. Zero-dependency CLI +
+  web demo. [DOI 10.5281/zenodo.25484058](https://doi.org/10.5281/zenodo.25484058)
+- **[Plot3D Visualizer](https://github.com/iiankitsingh/plot3d-visualizer)** —
+  interactive 3D real-estate and spatial plot visualizer.
+
+## Elsewhere
+
+- LinkedIn: https://www.linkedin.com/in/iiankitsingh
+- X: https://x.com/iiankitsingh
+- ORCID: https://orcid.org/0009-0004-6707-3666
+- Web: https://omsairam.in
+
+If a tool here saves you time or money, a star helps other people find it.
