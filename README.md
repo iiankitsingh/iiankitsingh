@@ -14,6 +14,9 @@ I'm a software developer, open-source contributor and real-estate practitioner i
 
 ## Reproducible research studies
 
+- [Procedural Visual Grounding Pilot](https://github.com/iiankitsingh/procedural-visual-grounding-pilot): 558 original synthetic images, masks and a held-out visual pointing robustness evaluation.
+- [Procedural Spatial-Scene Pilot](https://github.com/iiankitsingh/procedural-spatial-scene-pilot): 360 virtual floorplan scenes and 1,440 route evaluations using independent shortest-path checks.
+
 - [Confidence Intervals Under Skewness](https://github.com/iiankitsingh/mean-ci-under-skewness): fixed-seed Monte Carlo study of Student-t and percentile-bootstrap coverage, with 24,000 raw interval records and eight passing regression tests.
 - [Bike Demand Forecasting & Leakage Audit](https://github.com/iiankitsingh/bike-demand-leakage-audit): time-aware evaluation on the UCI Bike Sharing dataset, seasonal baselines, a boosted model, and explicit leakage controls.
 
