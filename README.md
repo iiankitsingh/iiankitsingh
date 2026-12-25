@@ -22,6 +22,10 @@ I'm a software developer, open-source contributor and real-estate practitioner i
 
 Contribution status reflects 26 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
 
+## Engineering writing
+
+- **[An aspect ratio is not a resolution: lessons from FFmpeg Skill 5.0](https://iiankitsingh.github.io/)** — output canvases, regression testing, and an open-source contribution that shipped.
+
 ## Interests
 
 Python · TypeScript · JavaScript · Developer tooling · Automated testing · Data integrity · Reproducible research
