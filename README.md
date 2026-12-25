@@ -1,6 +1,14 @@
+<img src="profile-banner.svg" width="1200" alt="Ankit Singh — software, research and property. Build, verify, share." />
+
+[PROJECTS](#selected-projects) · [RESEARCH](#reproducible-research-studies) · [OPEN SOURCE](#open-source-contributions) · [WRITING](#engineering-writing)
+
 # Ankit Singh
 
 I'm a software developer, open-source contributor and real-estate practitioner in Navi Mumbai, with an academic background in information technology. I build practical AI, property and developer tools, with an interest in software reliability, reproducible tests and local-first workflows.
+
+| 01 / BUILD | 02 / VERIFY | 03 / SHARE |
+| :--- | :--- | :--- |
+| AI, property and developer tools | Reproducible tests and local-first workflows | Open source and technical writing |
 
 ## Selected projects
 
