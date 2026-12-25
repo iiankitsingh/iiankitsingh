@@ -6,6 +6,7 @@ I'm a software developer, open-source contributor and real-estate practitioner i
 
 | Project | What it does |
 | --- | --- |
+| [Integer Boundary Conformance Lab](https://github.com/iiankitsingh/integer-boundary-conformance-lab) | Reproducible data-engine conformance study across NumPy, pandas, Polars, DuckDB and PyArrow: 59/59 applicable checks and 6 regression tests, with raw results and pinned dependencies. |
 | [Agent Cost Guard](https://github.com/iiankitsingh/agent-cost-guard) | A dependency-free Python CLI and web demo for estimating and checking token budgets. [Demo](https://iiankitsingh.github.io/agent-cost-guard/) · [Research artifact](https://doi.org/10.5281/zenodo.25484058) |
 | [Plot3D Visualizer](https://github.com/iiankitsingh/plot3d-visualizer) | An interactive WebGL spatial visualizer with procedural geometry, measurement, and shadow analysis. [Demo](https://iiankitsingh.github.io/plot3d-visualizer/) |
 | [DevLens](https://github.com/iiankitsingh/devlens-chrome-extension) | A browser extension for inspecting frontend technologies, page structure, and performance. |
