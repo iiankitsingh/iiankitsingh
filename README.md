@@ -12,6 +12,11 @@ I'm a software developer, open-source contributor and real-estate practitioner i
 | [DevLens](https://github.com/iiankitsingh/devlens-chrome-extension) | A browser extension for inspecting frontend technologies, page structure, and performance. |
 | [Parcel Evidence Desk](https://github.com/iiankitsingh/parcel-evidence-desk) | A local-first evidence review demonstration with synthetic records, reproducible receipts, and verification tests. |
 
+## Reproducible research studies
+
+- [Confidence Intervals Under Skewness](https://github.com/iiankitsingh/mean-ci-under-skewness): fixed-seed Monte Carlo study of Student-t and percentile-bootstrap coverage, with 24,000 raw interval records and eight passing regression tests.
+- [Bike Demand Forecasting & Leakage Audit](https://github.com/iiankitsingh/bike-demand-leakage-audit): time-aware evaluation on the UCI Bike Sharing dataset, seasonal baselines, a boosted model, and explicit leakage controls.
+
 ## Open-source contributions
 
 - **FFmpeg Skill**: Co-author of a main-branch commit credited in [v5.0.0 release notes](https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.0.0), for standard output canvases and aspect-ratio behavior ([PR #936](https://github.com/kajisho5/ffmpeg-skill/pull/936)).
