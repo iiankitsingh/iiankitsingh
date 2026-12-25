@@ -1,6 +1,6 @@
 # Ankit Singh
 
-Software developer and open-source contributor with an academic background in information technology. I focus on practical developer tools, software reliability, reproducible tests, and local-first workflows.
+I'm a software developer, open-source contributor and real-estate practitioner in Navi Mumbai, with an academic background in information technology. I build practical AI, property and developer tools, with an interest in software reliability, reproducible tests and local-first workflows.
 
 ## Selected projects
 
