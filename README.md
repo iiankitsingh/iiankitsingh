@@ -1,21 +1,29 @@
 # Ankit Singh
 
-Navi Mumbai real-estate practitioner building small, useful AI and
-property tools in public.
+Software developer and open-source contributor with an academic background in information technology. I focus on practical developer tools, software reliability, reproducible tests, and local-first workflows.
 
-## Featured
+## Selected projects
 
-- **[Agent Cost Guard](https://github.com/iiankitsingh/agent-cost-guard)** —
-  estimate and cap AI agent token cost before a run. Zero-dependency CLI +
-  web demo. [DOI 10.5281/zenodo.25484058](https://doi.org/10.5281/zenodo.25484058)
-- **[Plot3D Visualizer](https://github.com/iiankitsingh/plot3d-visualizer)** —
-  interactive 3D real-estate and spatial plot visualizer.
+| Project | What it does |
+| --- | --- |
+| [Agent Cost Guard](https://github.com/iiankitsingh/agent-cost-guard) | A dependency-free Python CLI and web demo for estimating and checking token budgets. [Demo](https://iiankitsingh.github.io/agent-cost-guard/) · [Research artifact](https://doi.org/10.5281/zenodo.25484058) |
+| [Plot3D Visualizer](https://github.com/iiankitsingh/plot3d-visualizer) | An interactive WebGL spatial visualizer with procedural geometry, measurement, and shadow analysis. [Demo](https://iiankitsingh.github.io/plot3d-visualizer/) |
+| [DevLens](https://github.com/iiankitsingh/devlens-chrome-extension) | A browser extension for inspecting frontend technologies, page structure, and performance. |
+| [Parcel Evidence Desk](https://github.com/iiankitsingh/parcel-evidence-desk) | A local-first evidence review demonstration with synthetic records, reproducible receipts, and verification tests. |
 
-## Elsewhere
+## Open-source contributions
 
-- LinkedIn: https://www.linkedin.com/in/iiankitsingh
-- X: https://x.com/iiankitsingh
-- ORCID: https://orcid.org/0009-0004-6707-3666
-- Web: https://omsairam.in
+- **FFmpeg Skill**: Co-author of a main-branch commit credited in [v5.0.0 release notes](https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.0.0), for standard output canvases and aspect-ratio behavior ([PR #936](https://github.com/kajisho5/ffmpeg-skill/pull/936)).
+- **FOREST**: Exact integer objective comparisons and regression coverage ([PR #673](https://github.com/mikamikasuki/forest/pull/673), open).
+- **Lipi Figma**: Fractional currency and delivery-time localization regression fixes ([PR #5](https://github.com/pixel-culture/lipi-figma/pull/5), open).
+- **Lipi Skill**: A worked Marathi localization audit with format and placeholder validation ([PR #12](https://github.com/not-krishna/lipi-skill/pull/12), open).
+- **Knolo Core**: Pinned local MCP integration and published-server smoke testing ([PR #3869](https://github.com/HiveForensics-AI/knolo-core/pull/3869), open).
+- **Hermes Agent**: Gateway model-metadata recovery fix ([PR #174263](https://github.com/NousResearch/hermes-agent/pull/174263), open).
 
-If a tool here saves you time or money, a star helps other people find it.
+Contribution status reflects 26 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
+
+## Interests
+
+Python · TypeScript · JavaScript · Developer tooling · Automated testing · Data integrity · Reproducible research
+
+[LinkedIn](https://www.linkedin.com/in/iiankitsingh) · [ORCID](https://orcid.org/0009-0004-6707-3666) · [X](https://x.com/iiankitsingh)
