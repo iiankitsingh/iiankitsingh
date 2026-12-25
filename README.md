@@ -14,9 +14,9 @@ I'm a software developer, open-source contributor and real-estate practitioner i
 ## Open-source contributions
 
 - **FFmpeg Skill**: Co-author of a main-branch commit credited in [v5.0.0 release notes](https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.0.0), for standard output canvases and aspect-ratio behavior ([PR #936](https://github.com/kajisho5/ffmpeg-skill/pull/936)).
-- **FOREST**: Exact integer objective comparisons and regression coverage ([PR #673](https://github.com/mikamikasuki/forest/pull/673), open).
-- **Lipi Figma**: Fractional currency and delivery-time localization regression fixes ([PR #5](https://github.com/pixel-culture/lipi-figma/pull/5), open).
-- **Lipi Skill**: A worked Marathi localization audit with format and placeholder validation ([PR #12](https://github.com/not-krishna/lipi-skill/pull/12), open).
+- **FOREST**: Three merged reliability fixes: exact integer objective comparisons ([#673](https://github.com/mikamikasuki/forest/pull/673)), correct input provenance receipts ([#674](https://github.com/mikamikasuki/forest/pull/674)), and prevention of stale verification results ([#675](https://github.com/mikamikasuki/forest/pull/675)).
+- **Lipi Figma**: Fractional currency and delivery-time localization regression fixes ([PR #5](https://github.com/pixel-culture/lipi-figma/pull/5), merged).
+- **Lipi Skill**: A worked Marathi localization audit with format and placeholder validation ([PR #12](https://github.com/not-krishna/lipi-skill/pull/12), merged).
 - **Knolo Core**: Pinned local MCP integration and published-server smoke testing ([PR #3869](https://github.com/HiveForensics-AI/knolo-core/pull/3869), open).
 - **Hermes Agent**: Gateway model-metadata recovery fix ([PR #174263](https://github.com/NousResearch/hermes-agent/pull/174263), open).
 
