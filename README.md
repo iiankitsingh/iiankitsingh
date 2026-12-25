@@ -24,7 +24,10 @@ Contribution status reflects 26 December 2026. Development work includes automat
 
 ## Engineering writing
 
-- **[An aspect ratio is not a resolution: lessons from FFmpeg Skill 5.0](https://iiankitsingh.github.io/)** — output canvases, regression testing, and an open-source contribution that shipped.
+[Engineering Notes](https://iiankitsingh.github.io/) · Original technical articles grounded in reproducible work.
+
+- [An aspect ratio is not a resolution: lessons from FFmpeg Skill 5.0](https://iiankitsingh.github.io/ffmpeg-aspect-ratio/)
+- [When one character counts twice: testing Unicode parity across Python and JavaScript](https://iiankitsingh.github.io/unicode-token-parity/)
 
 ## Interests
 
