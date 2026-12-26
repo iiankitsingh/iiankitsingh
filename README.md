@@ -23,6 +23,8 @@ I'm a software developer, open-source contributor and real-estate practitioner i
 ## Reproducible research studies
 
 - [Procedural Visual Grounding Pilot](https://github.com/iiankitsingh/procedural-visual-grounding-pilot): 558 original synthetic images, masks and a held-out visual pointing robustness evaluation.
+  - [Oracle decomposition](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/oracle-decomposition): 1,152 fresh synthetic scenes; a fixed rotation bank improved accuracy by 16.93 percentage points, with remaining failures decomposed by candidate extraction, point representation and ranking.
+  - [Pretrained SigLIP region-ranking study](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/siglip-study): 120 held-out synthetic scenes; 85.0% pointing accuracy versus 79.2% for a matched classical comparator. Raw checkpoints, tests and limitations are included.
 - [Procedural Spatial-Scene Pilot](https://github.com/iiankitsingh/procedural-spatial-scene-pilot): 360 virtual floorplan scenes and 1,440 route evaluations using independent shortest-path checks.
 
 - [Confidence Intervals Under Skewness](https://github.com/iiankitsingh/mean-ci-under-skewness): fixed-seed Monte Carlo study of Student-t and percentile-bootstrap coverage, with 24,000 raw interval records and eight passing regression tests.
