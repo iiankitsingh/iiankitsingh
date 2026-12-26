@@ -115,6 +115,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Allen Institute / Open Instruct**: [PR #2410 technical review](https://github.com/allenai/open-instruct/pull/2410#issuecomment-8103777552) — independent CPU packing-method validation on 60 synthetic cases, including indexed Dataset views; documented a non-blocking subset performance tradeoff. Not upstream merge or full training validation.
 - **FOREST statistical validation**: [PR #689 technical review](https://github.com/mikamikasuki/forest/pull/689#issuecomment-8090378583) — reproduced an asymmetric seed-support edge case and verified a minimal rejection condition.
 - **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — reproduced numerical path-count behavior and prepared the draft fix listed in the open submissions section.
 - **Microsoft PyRIT — technical research feedback (not a PR):** contributed feedback on scorer reliability; the issue reporter acknowledged the suggestion.
