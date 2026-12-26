@@ -28,6 +28,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 - [R² numerical stability](https://github.com/iiankitsingh/integer-boundary-conformance-lab/tree/main/r2-translation-invariance): 5,400 metric evaluations with exact rational oracles; separates large-offset input representation loss from computation error. Six tests and exact replay verified.
 - [Exact identifier joins](https://github.com/iiankitsingh/integer-boundary-conformance-lab/tree/main/exact-id-joins): 75 actual cross-engine conformance cases; integer schemas preserved row-pair identity, deliberate binary64 conversion conflated boundary values. Seven tests and independent oracle.
+- [Unsigned integer interoperability](https://github.com/iiankitsingh/integer-boundary-conformance-lab/tree/main/unsigned-interoperability): 32 full-range uint64 Parquet round trips and eight mixed-schema checks; exact integer preservation and native promotion behavior independently verified.
 
 - [Procedural Visual Grounding Pilot](https://github.com/iiankitsingh/procedural-visual-grounding-pilot): 558 original synthetic images, masks and a held-out visual pointing robustness evaluation.
   - [Oracle decomposition](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/oracle-decomposition): 1,152 fresh synthetic scenes; a fixed rotation bank improved accuracy by 16.93 percentage points, with remaining failures decomposed by candidate extraction, point representation and ranking.
