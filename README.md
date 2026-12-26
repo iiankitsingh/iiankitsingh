@@ -26,6 +26,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
   - [Oracle decomposition](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/oracle-decomposition): 1,152 fresh synthetic scenes; a fixed rotation bank improved accuracy by 16.93 percentage points, with remaining failures decomposed by candidate extraction, point representation and ranking.
   - [Pretrained SigLIP region-ranking study](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/siglip-study): 120 held-out synthetic scenes; 85.0% pointing accuracy versus 79.2% for a matched classical comparator. Raw checkpoints, tests and limitations are included.
   - [Statistical reliability audit](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/statistical-reliability): 2,304 paired scenes and 8,000 simulated datasets; pooled +15.58 pp, layout-aware interval 35% wider than the naive interval. Reproducible code, independent audit and limitations included.
+  - [Partial-silhouette study](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/partial-silhouette-study): 1,152 fresh synthetic scenes; +21.18 pp under joint rotation and occlusion, with a measured rotation-only trade-off. Exact replay verified.
 - [Procedural Spatial-Scene Pilot](https://github.com/iiankitsingh/procedural-spatial-scene-pilot): 360 virtual floorplan scenes and 1,440 route evaluations using independent shortest-path checks.
 
 - [Confidence Intervals Under Skewness](https://github.com/iiankitsingh/mean-ci-under-skewness): fixed-seed Monte Carlo study of Student-t and percentile-bootstrap coverage, with 24,000 raw interval records and eight passing regression tests.
@@ -45,8 +46,9 @@ Contribution status reflects 26 December 2026. Development work includes automat
 ### Research engineering and technical reviews
 
 - **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — independently reproduced a Polars two-hop path-count overflow above 32-bit integer limits; [Draft PR #3084](https://github.com/graphistry/pygraphistry/pull/3084) contains the tested fix (25 targeted regressions passed).
-- **OLMo-Eval (Allen Institute)**: [Omniscience grading](https://github.com/allenai/olmo-eval/issues/611#issuecomment-8084707921), [task-clustered benchmark uncertainty](https://github.com/allenai/olmo-eval/pull/658#issuecomment-8086560932), and [repeat-finalization uncertainty](https://github.com/allenai/olmo-eval/pull/621#issuecomment-8087068733) — reproduced numerical and evaluation edge cases and shared testable findings with the project.
+- **OLMo-Eval (Allen Institute)**: [Omniscience grading](https://github.com/allenai/olmo-eval/issues/611#issuecomment-8084707921), [task-clustered benchmark uncertainty](https://github.com/allenai/olmo-eval/pull/658#issuecomment-8086560932), [repeat-finalization uncertainty](https://github.com/allenai/olmo-eval/pull/621#issuecomment-8087068733), and [nested suite aggregation](https://github.com/allenai/olmo-eval/pull/659#issuecomment-8087932665) — reproduced numerical and evaluation edge cases and shared testable findings with the project.
 - **Hugging Face / Evaluate**: [PR #890 technical review](https://github.com/huggingface/evaluate/pull/890#issuecomment-8087294507) — reproduced a zero-weight bootstrap failure and proposed an explicit invalid-resample policy.
+- **Apache Arrow**: [PR #56388 technical review](https://github.com/apache/arrow/pull/56388#issuecomment-8087953478) — independently tested Spark Parquet schema validation and exact 64-bit integer round trips.
 
 These are public bug reports, draft patches and technical review contributions, not merged patches or affiliations.
 
