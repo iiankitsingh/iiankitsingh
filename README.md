@@ -22,6 +22,8 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ## Reproducible research studies
 
+- [Global climate trend window audit](https://github.com/iiankitsingh/climate-trend-window-audit): compared NASA GISTEMP v4 and NOAA GlobalTemp 6.1 across 117 overlapping 30-year windows. Both estimate their steepest global trend in 1996–2025; 702 rolling slopes verified by exact rational calculation. Historical analysis; no agency affiliation.
+
 - [R² numerical stability](https://github.com/iiankitsingh/integer-boundary-conformance-lab/tree/main/r2-translation-invariance): 5,400 metric evaluations with exact rational oracles; separates large-offset input representation loss from computation error. Six tests and exact replay verified.
 
 - [Procedural Visual Grounding Pilot](https://github.com/iiankitsingh/procedural-visual-grounding-pilot): 558 original synthetic images, masks and a held-out visual pointing robustness evaluation.
