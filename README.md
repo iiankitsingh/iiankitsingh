@@ -22,6 +22,8 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ## Reproducible research studies
 
+- [Construction-material escalation risk in India](https://github.com/iiankitsingh/india-construction-material-escalation): independent working paper using 48 months of official WPI data, 324 hypothetical material-price scenarios and independently reproduced results; illustrates how escalation may differ from headline inflation. [Read the paper](https://github.com/iiankitsingh/india-construction-material-escalation/blob/main/paper/india-construction-material-escalation.pdf).
+
 - [Global climate trend window audit](https://github.com/iiankitsingh/climate-trend-window-audit): compared NASA GISTEMP v4 and NOAA GlobalTemp 6.1 across 117 overlapping 30-year windows. Both estimate their steepest global trend in 1996–2025; 702 rolling slopes verified by exact rational calculation. Historical analysis; no agency affiliation.
 
 - [R² numerical stability](https://github.com/iiankitsingh/integer-boundary-conformance-lab/tree/main/r2-translation-invariance): 5,400 metric evaluations with exact rational oracles; separates large-offset input representation loss from computation error. Six tests and exact replay verified.
