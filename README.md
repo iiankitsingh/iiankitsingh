@@ -22,6 +22,8 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ## Reproducible research studies
 
+- [R² numerical stability](https://github.com/iiankitsingh/integer-boundary-conformance-lab/tree/main/r2-translation-invariance): 5,400 metric evaluations with exact rational oracles; separates large-offset input representation loss from computation error. Six tests and exact replay verified.
+
 - [Procedural Visual Grounding Pilot](https://github.com/iiankitsingh/procedural-visual-grounding-pilot): 558 original synthetic images, masks and a held-out visual pointing robustness evaluation.
   - [Oracle decomposition](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/oracle-decomposition): 1,152 fresh synthetic scenes; a fixed rotation bank improved accuracy by 16.93 percentage points, with remaining failures decomposed by candidate extraction, point representation and ranking.
   - [Pretrained SigLIP region-ranking study](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/siglip-study): 120 held-out synthetic scenes; 85.0% pointing accuracy versus 79.2% for a matched classical comparator. Raw checkpoints, tests and limitations are included.
@@ -31,6 +33,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 - [Confidence Intervals Under Skewness](https://github.com/iiankitsingh/mean-ci-under-skewness): fixed-seed Monte Carlo study of Student-t and percentile-bootstrap coverage, with 24,000 raw interval records and eight passing regression tests.
 - [Bike Demand Forecasting & Leakage Audit](https://github.com/iiankitsingh/bike-demand-leakage-audit): time-aware evaluation on the UCI Bike Sharing dataset, seasonal baselines, a boosted model, and explicit leakage controls.
+  - [Rolling-origin forecasting reliability](https://github.com/iiankitsingh/bike-demand-leakage-audit/tree/main/rolling-origin-extension): 8,646 matched hours in six historical folds; scheduled refitting improved pooled MAE, with temporal uncertainty and fold-level trade-offs reported.
 
 ## Open-source contributions
 
