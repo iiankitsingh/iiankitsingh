@@ -115,6 +115,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Allen Institute / Open Instruct**: [PR #2408 checkpoint replay validation](https://github.com/allenai/open-instruct/pull/2408#issuecomment-8103866096) — 48/48 additional synthetic CPU replay cases matched exact uninterrupted batch sequences; prior implementation mismatched all 48. Simulated ranks only.
 - **EvoScientist**: [PR #1103 technical validation](https://github.com/EvoScientist/EvoScientist/pull/1103#issuecomment-8103844333) — independently verified 16 exact rich-text conversion cases at the pinned source revision (base: two unchanged controls); SDK/API/client rendering not tested.
 - **Allen Institute / Open Instruct**: [PR #2410 technical review](https://github.com/allenai/open-instruct/pull/2410#issuecomment-8103777552) — independent CPU packing-method validation on 60 synthetic cases, including indexed Dataset views; documented a non-blocking subset performance tradeoff. Not upstream merge or full training validation.
 - **FOREST statistical validation**: [PR #689 technical review](https://github.com/mikamikasuki/forest/pull/689#issuecomment-8090378583) — reproduced an asymmetric seed-support edge case and verified a minimal rejection condition.
