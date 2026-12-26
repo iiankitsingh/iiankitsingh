@@ -132,6 +132,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Vortex (Linux Foundation)**: [Vortex PR #13663 technical review](https://github.com/vortex-data/vortex/pull/13663#issuecomment-8105575053) — reproduced seven empty-projection row-count discrepancies in the pinned Python wrapper using the released native reader and adapter; eight nonempty controls passed on Linux and macOS. PR native build unverified.
+
 - **Allen Institute / Open Instruct**: [PR #2408 checkpoint replay validation](https://github.com/allenai/open-instruct/pull/2408#issuecomment-8103866096) — 48/48 additional synthetic CPU replay cases matched exact uninterrupted batch sequences; prior implementation mismatched all 48. Simulated ranks only.
 - **EvoScientist**: [PR #1103 technical validation](https://github.com/EvoScientist/EvoScientist/pull/1103#issuecomment-8103844333) — independently verified 16 exact rich-text conversion cases at the pinned source revision (base: two unchanged controls); SDK/API/client rendering not tested.
 - **Allen Institute / Open Instruct**: [PR #2410 technical review](https://github.com/allenai/open-instruct/pull/2410#issuecomment-8103777552) — independent CPU packing-method validation on 60 synthetic cases, including indexed Dataset views; documented a non-blocking subset performance tradeoff. Not upstream merge or full training validation.
