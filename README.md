@@ -57,28 +57,64 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ## Open-source contributions
 
-**Merged / credited**
+[MERGED](#merged-upstream-pull-requests) · [OPEN](#open-submitted-pull-requests) · [CLOSED](#closed-without-an-upstream-merge) · [CO-AUTHORED](#co-authorship-and-release-credit) · [REVIEWS](#research-engineering-and-technical-reviews)
 
-- **FFmpeg Skill**: Co-author of a main-branch commit credited in [v5.0.0 release notes](https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.0.0), for standard output canvases and aspect-ratio behavior ([PR #936](https://github.com/kajisho5/ffmpeg-skill/pull/936)).
-- **FOREST**: Three merged reliability fixes: exact integer objective comparisons ([#673](https://github.com/mikamikasuki/forest/pull/673)), correct input provenance receipts ([#674](https://github.com/mikamikasuki/forest/pull/674)), and prevention of stale verification results ([#675](https://github.com/mikamikasuki/forest/pull/675)). [Draft PR #737](https://github.com/mikamikasuki/forest/pull/737) prevents a partition-dependent sample identity from bypassing train/test leakage checks (119 related tests passed). [Draft PR #738](https://github.com/mikamikasuki/forest/pull/738) rejects ambiguous duplicate-key research metrics before result promotion (36 targeted and related tests passed). [Draft PR #739](https://github.com/mikamikasuki/forest/pull/739) distinguishes current and historical same-revision run lineage (10 targeted and related tests passed). [Draft PR #740](https://github.com/mikamikasuki/forest/pull/740) restricts raw-data admission to accepted, artifact-bound verification (six SQLite acceptance tests passed).
-- **Lipi Figma**: Fractional currency and delivery-time localization regression fixes ([PR #5](https://github.com/pixel-culture/lipi-figma/pull/5), merged).
-- **Lipi Skill**: A worked Marathi localization audit with format and placeholder validation ([PR #12](https://github.com/not-krishna/lipi-skill/pull/12), merged).
-- **ChurchCRM**: [PR #14473](https://github.com/ChurchCRM/CRM/pull/14473) — merged into `master`; preserves refresh behavior in the database-outage fallback.
-**Open pull requests (not merged)**
+### Merged upstream pull requests
 
-- **Knolo Core**: Pinned local MCP integration and published-server smoke testing ([PR #3869](https://github.com/HiveForensics-AI/knolo-core/pull/3869), open).
-- **Hermes Agent**: Gateway model-metadata recovery fix ([PR #174263](https://github.com/NousResearch/hermes-agent/pull/174263), open).
-- **Meta — open PRs (under review, not merged):** [facebook/Ax #5389](https://github.com/facebook/Ax/pull/5389) rejects non-finite `n`/`p` inputs in `torch_utils`; [facebook/stylex #2208](https://github.com/facebook/stylex/pull/2208) adds `babel-plugin` regression coverage for `@stylexjs/open-props`; [facebookincubator/meta-wearables-dat-ios #4045](https://github.com/facebookincubator/meta-wearables-dat-ios/pull/4045) validates required DatApi credentials in `MockDevice`; [facebookincubator/meta-wearables-dat-android #1427](https://github.com/facebookincubator/meta-wearables-dat-android/pull/1427) rejects non-finite `fps` in `MockDeviceCamera`.
-- **Adobe — open PR (under review, not merged):** [adobe/aem-boilerplate-xwalk #1212](https://github.com/adobe/aem-boilerplate-xwalk/pull/1212) guards malformed metadata and JSON parsing.
-- **Grafana — open PR (not merged):** [grafana/grafana-community-plugins #2011](https://github.com/grafana/grafana-community-plugins/pull/2011) adds a Grafana Community plugin catalog entry; CLA/maintainer review still pending.
+**6 confirmed upstream merges in 4 repositories.** These were merged by upstream maintainers, not merely submitted.
 
-Contribution status reflects 27 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
+| Project | Merged contribution |
+| --- | --- |
+| [ChurchCRM](https://github.com/ChurchCRM/CRM) | [#14473](https://github.com/ChurchCRM/CRM/pull/14473) — preserve refresh behavior in the database-outage fallback. |
+| [FOREST](https://github.com/mikamikasuki/forest) | [#673](https://github.com/mikamikasuki/forest/pull/673) — exact integer objective comparisons. |
+| FOREST | [#674](https://github.com/mikamikasuki/forest/pull/674) — record explicit input provenance receipts. |
+| FOREST | [#675](https://github.com/mikamikasuki/forest/pull/675) — prevent historical verification from replacing current producer verdicts. |
+| [Lipi Figma](https://github.com/pixel-culture/lipi-figma) | [#5](https://github.com/pixel-culture/lipi-figma/pull/5) — fractional currency and delivery-time localization regressions. |
+| [Lipi Skill](https://github.com/not-krishna/lipi-skill) | [#12](https://github.com/not-krishna/lipi-skill/pull/12) — worked Maharashtra Marathi property-search audit with format and placeholder validation. |
+
+### Open submitted pull requests
+
+Selected authored upstream submissions. These are **open, not merged**; a draft is not a maintainer approval.
+
+| Project | Submitted work | Status |
+| --- | --- | --- |
+| Meta Ax | [#5389](https://github.com/meta/Ax/pull/5389) — restore scale invariance of coefficient of determination | Open |
+| Meta StyleX | [#2208](https://github.com/meta/stylex/pull/2208) — enable source maps in Babel transform | Open |
+| Meta Facebook iOS SDK | [#4045](https://github.com/meta/facebook-ios-sdk/pull/4045) — privacy-manifest declaration for login kit | Open |
+| Meta Facebook Android SDK | [#1427](https://github.com/meta/facebook-android-sdk/pull/1427) — preserve floating-point event value | Open |
+| Adobe DA-NX | [#1212](https://github.com/adobe/da-nx/pull/1212) — improve response-status handling | Open |
+| Grafana MCP | [#2011](https://github.com/grafana/mcp-grafana/pull/2011) — preserve integration query parameter | Open |
+| Hermes Agent | [#174263](https://github.com/NousResearch/hermes-agent/pull/174263) — gateway model-metadata recovery | Open |
+| Knolo Core | [#3869](https://github.com/HiveForensics-AI/knolo-core/pull/3869) — pinned local Zencoder integration and published-server smoke test | Open |
+| FOREST | [#737](https://github.com/mikamikasuki/forest/pull/737) — train/test split identity consistency; 119 related tests passed | Draft |
+| FOREST | [#738](https://github.com/mikamikasuki/forest/pull/738) — reject ambiguous duplicate-key research metrics; 36 related tests passed | Draft |
+| FOREST | [#739](https://github.com/mikamikasuki/forest/pull/739) — authoritative completed-run lineage; 10 related tests passed | Draft |
+| FOREST | [#740](https://github.com/mikamikasuki/forest/pull/740) — accepted artifact-bound raw verification; six SQLite acceptance tests passed | Draft |
+| PyGraphistry | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — correct integer width in graph path-count computation; 25 targeted regressions passed | Draft |
+| Curated project lists | [#959](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/959) and [#3](https://github.com/Sameersribot/awesome-ai-agents-2027/pull/3) — submitted project listings | Open |
+
+[Browse authored pull requests on GitHub](https://github.com/pulls?q=is%3Apr+author%3Aiiankitsingh).
+
+### Closed without an upstream merge
+
+- **FFmpeg Skill**: [PR #936](https://github.com/kajisho5/ffmpeg-skill/pull/936) — closed without merging the original PR. The maintainer independently incorporated the intended behavior in the v5 rewrite and credited the contribution separately below.
+
+### Co-authorship and release credit
+
+- **FFmpeg Skill v5.0.0**: credited as a co-author on the [v5 main-branch commit](https://github.com/kajisho5/ffmpeg-skill/commit/b9587247e2e1eacbea8311f0f13725bb5bbaa139) and in the [official release notes](https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.0.0) for output canvas and aspect-ratio behavior. This is release/commit credit, distinct from a merged authored pull request.
+
+### Own repositories and forks
+
+- [Magentic-UI fork PR #1](https://github.com/iiankitsingh/magentic-ui/pull/1) — merged **in my fork only**, not in Microsoft's upstream repository.
+- [Agent Cost Guard PR #2](https://github.com/iiankitsingh/agent-cost-guard/pull/2), [#3](https://github.com/iiankitsingh/agent-cost-guard/pull/3), [#4](https://github.com/iiankitsingh/agent-cost-guard/pull/4) — merged in my own repository, not counted among external merges.
+
+Status checked 27 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
 
 ### Research engineering and technical reviews
 
 - **FOREST statistical validation**: [PR #689 technical review](https://github.com/mikamikasuki/forest/pull/689#issuecomment-8090378583) — reproduced an asymmetric seed-support edge case and verified a minimal rejection condition.
-- **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — independently reproduced a Polars two-hop path-count overflow above 32-bit integer limits; [Draft PR #3084](https://github.com/graphistry/pygraphistry/pull/3084) contains the tested fix (25 targeted regressions passed).
-- **Microsoft PyRIT — research comment (not a PR):** [comment](https://github.com/microsoft/PyRIT/issues/5691#issuecomment-8098476187) on issue #5691: suggested that `SnowballNegationScorer` misses comma/`isn't` prime negation; the reporter thanked me for the suggestion.
+- **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — reproduced numerical path-count behavior and prepared the draft fix listed in the open submissions section.
+- **Microsoft PyRIT — technical research feedback (not a PR):** contributed feedback on scorer reliability; the issue reporter acknowledged the suggestion.
 - **OLMo-Eval (Allen Institute) — research comments:** [Omniscience grading](https://github.com/allenai/olmo-eval/issues/611#issuecomment-8084707921), [task-clustered benchmark uncertainty](https://github.com/allenai/olmo-eval/pull/658#issuecomment-8086560932), [repeat-finalization uncertainty](https://github.com/allenai/olmo-eval/pull/621#issuecomment-8087068733), [nested suite aggregation](https://github.com/allenai/olmo-eval/pull/659#issuecomment-8087932665), [CharXiv configuration identity](https://github.com/allenai/olmo-eval/pull/648#issuecomment-8088243272), [system-turn template fallback](https://github.com/allenai/olmo-eval/pull/661#issuecomment-8088006166), and [RoPE registry lifetime](https://github.com/allenai/olmo-eval/pull/656#issuecomment-8096714992) — reproduced numerical and evaluation edge cases and shared testable findings with the project. The RoPE review reproduced a model-load failure with Transformers 5.27.1 and CPU PyTorch using a tiny local Qwen3.5 checkpoint. The #658 author [agreed with the paired-test points](https://github.com/allenai/olmo-eval/pull/658#issuecomment-8089619536) and offered future regression-test coordination after maintainer review.
 - **OLMo-Core (Allen Institute)**: [PR #1018 scheduler review](https://github.com/allenai/Olmo-core/pull/1018#issuecomment-8091040560) — reproduced a scalar horizon/zero-duration regression and tested a minimal guard. The author [credited the finding and implemented the guard with regression tests](https://github.com/allenai/Olmo-core/pull/1018#issuecomment-8094567812); the PR remains open. [PR #1025 loss-mask review](https://github.com/allenai/Olmo-core/pull/1025#issuecomment-8091109213) — independently reproduced padding-dependent supervision with actual CPU PyTorch; left/right and standalone controls documented. The author [independently reproduced the observation](https://github.com/allenai/Olmo-core/pull/1025#issuecomment-8091606134). The author [subsequently narrowed the regression tests](https://github.com/allenai/Olmo-core/pull/1025#issuecomment-8095376113) and reported 94 targeted CPU tests passed; the production-loss question remains a separate follow-up. [PR #970 cache cleanup review](https://github.com/allenai/Olmo-core/pull/970#issuecomment-8091974987) — reproduced concurrent file-removal and dangling-symlink edge cases with an isolated filesystem harness. The contributor [confirmed both findings and implemented fixes](https://github.com/allenai/Olmo-core/pull/970#issuecomment-8099436838), reporting ten targeted tests passed; the PR remains open.
 - **Hugging Face / Evaluate**: [PR #890 technical review](https://github.com/huggingface/evaluate/pull/890#issuecomment-8087294507) — reproduced a zero-weight bootstrap failure and proposed an explicit invalid-resample policy. [PR #940 technical review](https://github.com/huggingface/evaluate/pull/940#issuecomment-8088309567) — verified precision improvements and residual R² translation sensitivity using an exact rational oracle.
@@ -88,7 +124,7 @@ Contribution status reflects 27 December 2026. Development work includes automat
 - **Apache Arrow**: [PR #56388 technical review](https://github.com/apache/arrow/pull/56388#issuecomment-8087953478) — independently tested Spark Parquet schema validation and exact 64-bit integer round trips.
 - **Microsoft Magentic-UI — fix ready in fork**: [Issue #620 proposal](https://github.com/microsoft/magentic-ui/issues/620#issuecomment-8099731511) — [fork-only patch](https://github.com/iiankitsingh/magentic-ui/pull/1) passed eight CI jobs (1,038 Python tests passed, 17 skipped, one expected failure); upstream PRs are collaborators-only, so no upstream PR or merge is claimed.
 
-These are public bug reports, draft patches and technical review contributions, not merged patches or affiliations.
+The items in this review section are public research feedback and technical investigations, not upstream merges or institutional affiliations.
 
 ## Engineering writing
 
