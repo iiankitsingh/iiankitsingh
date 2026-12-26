@@ -133,6 +133,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Allen Institute / Open Instruct**: [issue #2415 reward-metric design discussion](https://github.com/allenai/open-instruct/issues/2415#issuecomment-8098801773) — identified why a fixed threshold can misclassify scaled or weighted partial rewards. The issue author [explicitly acknowledged the tradeoff and proposed per-verifier full-score comparison](https://github.com/allenai/open-instruct/issues/2415#issuecomment-8105795800). No authored PR or merge claimed.
+
 - **Vortex (Linux Foundation)**: [Vortex PR #13663 technical review](https://github.com/vortex-data/vortex/pull/13663#issuecomment-8105575053) — reproduced seven empty-projection row-count discrepancies in the pinned Python wrapper using the released native reader and adapter; eight nonempty controls passed on Linux and macOS. PR native build unverified.
 
 - **Allen Institute / Open Instruct**: [PR #2408 checkpoint replay validation](https://github.com/allenai/open-instruct/pull/2408#issuecomment-8103866096) — 48/48 additional synthetic CPU replay cases matched exact uninterrupted batch sequences; prior implementation mismatched all 48. Simulated ranks only.
