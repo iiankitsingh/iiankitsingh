@@ -4,11 +4,11 @@
 
 # Ankit Singh
 
-I'm a software developer, open-source contributor and real-estate practitioner in Navi Mumbai, with an academic background in information technology. I build practical AI, property and developer tools, with an interest in software reliability, reproducible tests and local-first workflows.
+I'm a software developer and open-source contributor in Navi Mumbai, with an academic background in information technology. I build developer tools and reproducible research projects, with an interest in software reliability, rigorous testing and local-first workflows.
 
 | 01 / BUILD | 02 / VERIFY | 03 / SHARE |
 | :--- | :--- | :--- |
-| AI, property and developer tools | Reproducible tests and local-first workflows | Open source and technical writing |
+| Developer tools and research software | Reproducible tests and local-first workflows | Open source and technical writing |
 
 ## Selected projects
 
@@ -40,6 +40,14 @@ I'm a software developer, open-source contributor and real-estate practitioner i
 - **Hermes Agent**: Gateway model-metadata recovery fix ([PR #174263](https://github.com/NousResearch/hermes-agent/pull/174263), open).
 
 Contribution status reflects 26 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
+
+### Research engineering and technical reviews
+
+- **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — independently reproduced a Polars two-hop path-count overflow above 32-bit integer limits; issue reported with a tested regression fix in preparation.
+- **OLMo-Eval (Allen Institute)**: [Omniscience grading](https://github.com/allenai/olmo-eval/issues/611#issuecomment-8084707921), [task-clustered benchmark uncertainty](https://github.com/allenai/olmo-eval/pull/658#issuecomment-8086560932), and [repeat-finalization uncertainty](https://github.com/allenai/olmo-eval/pull/621#issuecomment-8087068733) — reproduced numerical and evaluation edge cases and shared testable findings with the project.
+- **Hugging Face / Evaluate**: [PR #890 technical review](https://github.com/huggingface/evaluate/pull/890#issuecomment-8087294507) — reproduced a zero-weight bootstrap failure and proposed an explicit invalid-resample policy.
+
+These are public bug reports and technical review contributions, not merged patches or affiliations.
 
 ## Engineering writing
 
