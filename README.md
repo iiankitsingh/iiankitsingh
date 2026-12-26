@@ -43,11 +43,11 @@ Contribution status reflects 26 December 2026. Development work includes automat
 
 ### Research engineering and technical reviews
 
-- **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — independently reproduced a Polars two-hop path-count overflow above 32-bit integer limits; issue reported with a tested regression fix in preparation.
+- **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — independently reproduced a Polars two-hop path-count overflow above 32-bit integer limits; [Draft PR #3084](https://github.com/graphistry/pygraphistry/pull/3084) contains the tested fix (25 targeted regressions passed).
 - **OLMo-Eval (Allen Institute)**: [Omniscience grading](https://github.com/allenai/olmo-eval/issues/611#issuecomment-8084707921), [task-clustered benchmark uncertainty](https://github.com/allenai/olmo-eval/pull/658#issuecomment-8086560932), and [repeat-finalization uncertainty](https://github.com/allenai/olmo-eval/pull/621#issuecomment-8087068733) — reproduced numerical and evaluation edge cases and shared testable findings with the project.
 - **Hugging Face / Evaluate**: [PR #890 technical review](https://github.com/huggingface/evaluate/pull/890#issuecomment-8087294507) — reproduced a zero-weight bootstrap failure and proposed an explicit invalid-resample policy.
 
-These are public bug reports and technical review contributions, not merged patches or affiliations.
+These are public bug reports, draft patches and technical review contributions, not merged patches or affiliations.
 
 ## Engineering writing
 
