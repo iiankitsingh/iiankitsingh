@@ -37,6 +37,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 - [Confidence Intervals Under Skewness](https://github.com/iiankitsingh/mean-ci-under-skewness): fixed-seed Monte Carlo study of Student-t and percentile-bootstrap coverage, with 24,000 raw interval records and eight passing regression tests.
 - [Bike Demand Forecasting & Leakage Audit](https://github.com/iiankitsingh/bike-demand-leakage-audit): time-aware evaluation on the UCI Bike Sharing dataset, seasonal baselines, a boosted model, and explicit leakage controls.
   - [Rolling-origin forecasting reliability](https://github.com/iiankitsingh/bike-demand-leakage-audit/tree/main/rolling-origin-extension): 8,646 matched hours in six historical folds; scheduled refitting improved pooled MAE, with temporal uncertainty and fold-level trade-offs reported.
+  - [Chronological interval calibration](https://github.com/iiankitsingh/bike-demand-leakage-audit/tree/main/chronological-interval-calibration): 7,226 observed historical forecast hours; time-of-day rolling calibration improved 90%-nominal coverage from 84.00% to 89.75% and interval score by 20.46%, with width and conditional-coverage trade-offs documented.
 
 ## Open-source contributions
 
