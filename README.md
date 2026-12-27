@@ -144,6 +144,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Apple Core ML Tools**: [unique-values conversion native CPU review #2958](https://github.com/apple/coremltools/pull/2958#issuecomment-8114798484): Mac M1 finite-input counts improved 8/28 → 28/28; all-output agreement 6/28 → 15/28, residual correctness limits documented. Independent technical review, not own PR.
+
 - **Apple Core ML Tools**: [variance/std correction native CPU review #2957](https://github.com/apple/coremltools/pull/2957#issuecomment-8114457202): 24 converted ML Program models per revision on M1, 68/96 → 96/96 exact-reference comparisons within tolerance, 48 explicit correction controls unchanged; two identical replays using official 9.0 native libraries. Technical review, not own PR.
 
 - **Apple Core ML Tools**: [PR #2977 independent Apple Silicon CPU validation](https://github.com/apple/coremltools/pull/2977#issuecomment-8112796406) — 792 full-sparsity mask cases (176 base failures, zero at proposed head); 3,168 matched partial-sparsity comparisons unchanged. Function-level review only, not a merged PR or Core ML runtime test.
