@@ -147,6 +147,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Google GNM / numerical modeling**: [PR #416 matrix scaling review](https://github.com/google/GNM/pull/416#issuecomment-8127539593) — 1,008 synthetic bases; 494 warning cases eliminated, including 224 overcomplete bases; verified additional regression input. Technical review, not a merged PR.
 - **Modin / distributed dataframe API**: [PR #7724 covariance label review](https://github.com/modin-project/modin/pull/7724#issuecomment-8126664162) — 360 Python-engine cases; 144 corrections and 180 unchanged controls. Technical review, not a merged PR.
 - **SQLGlot / cross-database SQL**: [PR #9694 decimal translation validation](https://github.com/tobymao/sqlglot/pull/9694#issuecomment-8125757825) — 135 DuckDB executions confirmed exact values and decimal precision/scale; 24 explicit CAST controls unchanged. Technical review, not a merged PR.
 - **Ibis / SQL data engineering**: [PR #12298 SQLite export review](https://github.com/ibis-project/ibis/pull/12298#issuecomment-8125543841) — 192 export cases across Arrow, Polars, Parquet and CSV verified 96 corrections and 1,680 exact exported rows. Technical review, not a merged PR.
