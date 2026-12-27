@@ -146,6 +146,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- [BoTorch #3605](https://github.com/meta-pytorch/botorch/pull/3605#issuecomment-8123926272): independent constrained-sampling validation; all 3,456 repeated-coefficient samples feasible on the proposed fix, versus 827 on base, with 1,152 unchanged controls.
 - [Google DeepMind Distrax #410](https://github.com/google-deepmind/distrax/pull/410#issuecomment-8122742320): numerical mixture variance and analytic gradient audit, 1,296 cases; 122 variance corrections and all gradient controls passed.
 - [imbalanced-learn #1267](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1267#issuecomment-8121538934): independent confusion-count validation of zero-support reporting (360 corrected calls, 216 unchanged controls; weighted edge cases).
 - **Optuna:** [categorical PED-ANOVA importance review #7048](https://github.com/optuna/optuna/pull/7048#issuecomment-8120960090) — exact rational comparison of 675 categorical mixtures and 72 public importance scenarios.
