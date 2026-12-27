@@ -111,7 +111,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | Project | Submitted work | Status |
 | --- | --- | --- |
 | sktime | [#12585](https://github.com/sktime/sktime/pull/12585) — expose SqueezeHierarchy in the hierarchical transformer API reference; 19 tests and 13 doctest steps passed | Draft |
-| SHAP | [#5488](https://github.com/shap/shap/pull/5488) — reproducible offline benchmark notebook using six per-class explanation curves; fresh IPython verification | Draft |
+| SHAP | [#5488](https://github.com/shap/shap/pull/5488) — reproducible offline benchmark notebook using six per-class explanation curves; five Jupyter cells executed, three plots saved | Draft |
 | Meta Ax | [#5389](https://github.com/meta/Ax/pull/5389) — restore scale invariance of coefficient of determination | Open; CLA signed |
 | Meta OpenZL | [#1449](https://github.com/meta/openzl/pull/1449) — Fix one-element heap overrun in parquet graph metadata arrays | Open; CLA signed |
 | Meta StyleX | [#2208](https://github.com/meta/stylex/pull/2208) — enable source maps in Babel transform | Open |
