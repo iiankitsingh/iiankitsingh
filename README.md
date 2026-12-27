@@ -145,6 +145,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- [SHAP #5481](https://github.com/shap/shap/pull/5481#issuecomment-8118788553): independent exact hierarchical permutation oracle for coalition attributions; 140 erroneous collision rows corrected, 192 unique-name controls unchanged; two reproducible CPU runs.
 - **Hugging Face / Evaluate**: [PR #933 classification metric compatibility review](https://github.com/huggingface/evaluate/pull/933#issuecomment-8117604681) — 216 weighted/unweighted binary, multiclass and multilabel cases through the public local metric loader: 108 singleton failures corrected, 108 aggregate and array controls unchanged; exact rational oracle, direct/chunked inputs and two repeatable CPU runs. Technical review, not an authored PR.
 
 - **XGBoost**: [PR #13042 callback-order review](https://github.com/dmlc/xgboost/pull/13042#issuecomment-8117045115) — 108 real CPU training/CV/sklearn cases: complete callback delivery 36/108 → 108/108, all prediction/metric controls matched; final checkpoints 4/8 → 8/8 including continued training and save-best. Two exact replays; released native runtime with pinned Python callback class, technical review.
