@@ -145,6 +145,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Optuna:** [categorical PED-ANOVA importance review #7048](https://github.com/optuna/optuna/pull/7048#issuecomment-8120960090) — exact rational comparison of 675 categorical mixtures and 72 public importance scenarios.
 - **Nixtla StatsForecast:** [CES simulation covariance review #1376](https://github.com/Nixtla/statsforecast/pull/1376#issuecomment-8120428098) — 748 deterministic paths and 60 cross-horizon covariance configurations verified against an independent state-space oracle.
 - [Google DeepMind Distrax #411](https://github.com/google-deepmind/distrax/pull/411#issuecomment-8119878334): exact probability-mass oracle for clipped discrete distributions; 96 cases corrected, 60 remaining pre-existing float-valued TFP cases identified; 16 continuous controls unchanged.
 - [Hugging Face Accelerate #4680](https://github.com/huggingface/accelerate/pull/4680#issuecomment-8119309711): independent streaming data-loader lifecycle audit, 48 early-close/exception/nested cases corrected, 16 complete-iteration controls unchanged; exact CPU replay.
