@@ -143,6 +143,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Xarray**: [issue #12195 independent validation](https://github.com/pydata/xarray/issues/12195#issuecomment-8112635310) — reproduced the grouped-bin label failure in 24 synthetic DataArray/Dataset calls, identified a second category-access failure and an IntervalIndex edge case; two identical macOS replays. Technical evidence only; no competing PR or merge claimed.
+
 - **Allen Institute / Open Instruct**: [issue #2415 reward-metric design discussion](https://github.com/allenai/open-instruct/issues/2415#issuecomment-8098801773) — identified why a fixed threshold can misclassify scaled or weighted partial rewards. The issue author [explicitly acknowledged the tradeoff and proposed per-verifier full-score comparison](https://github.com/allenai/open-instruct/issues/2415#issuecomment-8105795800). The issue author’s subsequent [open PR #2417](https://github.com/allenai/open-instruct/pull/2417) includes that weighted-verifier threshold design and regression tests; review pending. No authorship or merge claimed for this PR.
 
 - **Vortex (Linux Foundation)**: [Vortex PR #13663 technical review](https://github.com/vortex-data/vortex/pull/13663#issuecomment-8105575053) — reproduced seven empty-projection row-count discrepancies in the pinned Python wrapper using the released native reader and adapter; eight nonempty controls passed on Linux and macOS. PR native build unverified.
