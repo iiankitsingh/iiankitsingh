@@ -106,10 +106,11 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**20 authored upstream pull requests are open** (verified 28 December 2026, 01:18 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**21 authored upstream pull requests are open, including one draft** (verified 28 December 2026, 01:52 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
+| Ai2 cached_path | [#276](https://github.com/allenai/cached_path/pull/276) — command-line resource resolver; 20 selected tests and wheel/docs build passed | Draft |
 | sktime | [#12585](https://github.com/sktime/sktime/pull/12585) — expose SqueezeHierarchy in the hierarchical transformer API reference; 19 tests and 13 doctest steps passed | Open |
 | SHAP | [#5488](https://github.com/shap/shap/pull/5488) — reproducible offline benchmark notebook using six per-class explanation curves; five Jupyter cells executed, three plots saved | Open |
 | Meta Ax | [#5389](https://github.com/meta/Ax/pull/5389) — restore scale invariance of coefficient of determination | Open; CLA signed |
