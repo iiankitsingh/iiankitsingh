@@ -106,14 +106,15 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**19 authored upstream pull requests are open, including three drafts** (verified 28 December 2026, 23:54 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**20 authored upstream pull requests are open, including three drafts** (verified 28 December 2026, 01:18 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
+| sktime | [#12585](https://github.com/sktime/sktime/pull/12585) — expose SqueezeHierarchy in the hierarchical transformer API reference; 19 tests and 13 doctest steps passed | Draft |
 | SHAP | [#5488](https://github.com/shap/shap/pull/5488) — reproducible offline benchmark notebook using six per-class explanation curves; fresh IPython verification | Draft |
 | Meta Ax | [#5389](https://github.com/meta/Ax/pull/5389) — restore scale invariance of coefficient of determination | Open; CLA signed |
 | Meta OpenZL | [#1449](https://github.com/meta/openzl/pull/1449) — Fix one-element heap overrun in parquet graph metadata arrays | Open; CLA signed |
- Meta StyleX | [#2208](https://github.com/meta/stylex/pull/2208) — enable source maps in Babel transform | Open |
+| Meta StyleX | [#2208](https://github.com/meta/stylex/pull/2208) — enable source maps in Babel transform | Open |
 | Meta Facebook iOS SDK | [#4045](https://github.com/meta/facebook-ios-sdk/pull/4045) — privacy-manifest declaration for login kit | Open |
 | Meta Facebook Android SDK | [#1427](https://github.com/meta/facebook-android-sdk/pull/1427) — preserve floating-point event value | Open |
 | Adobe DA-NX | [#1212](https://github.com/adobe/da-nx/pull/1212) — improve response-status handling | Open |
@@ -126,7 +127,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | FOREST | [#740](https://github.com/mikamikasuki/forest/pull/740) — accepted artifact-bound raw verification; six SQLite acceptance tests passed | Open; ready for review |
 | FOREST | [#756](https://github.com/mikamikasuki/forest/pull/756) — reject infeasible one-pair computed hypothesis tests; 180 related tests passed; both upstream CI checks passed | Open; ready for review |
 | FOREST | [#757](https://github.com/mikamikasuki/forest/pull/757) — reject contradictory reported paired Brier direction; 75 Mac/Linux statistical-results tests and 199 related Linux checks passed (three TeX cases excluded) | Draft |
-| PyGraphistry | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — correct integer width in graph path-count computation; 25 targeted regressions passed | Draft |
+| PyGraphistry | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — correct integer width in graph path-count computation; 25 targeted regressions passed | Open |
 | Curated project lists | [#959](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/959) and [#3](https://github.com/Sameersribot/awesome-ai-agents-2027/pull/3) — submitted project listings | Open |
 
 [Browse all authored pull requests using public GitHub search](https://github.com/search?q=is%3Apr+author%3Aiiankitsingh&type=pullrequests).
