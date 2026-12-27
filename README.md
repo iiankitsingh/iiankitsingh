@@ -146,6 +146,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **SQLGlot / cross-database SQL**: [PR #9694 decimal translation validation](https://github.com/tobymao/sqlglot/pull/9694#issuecomment-8125757825) — 135 DuckDB executions confirmed exact values and decimal precision/scale; 24 explicit CAST controls unchanged. Technical review, not a merged PR.
 - **Ibis / SQL data engineering**: [PR #12298 SQLite export review](https://github.com/ibis-project/ibis/pull/12298#issuecomment-8125543841) — 192 export cases across Arrow, Polars, Parquet and CSV verified 96 corrections and 1,680 exact exported rows. Technical review, not a merged PR.
 - **PyWhy / DoWhy**: [PR #1925 counterfactual row-alignment review](https://github.com/py-why/dowhy/pull/1925#issuecomment-8125444876) — 192 synthetic counterfactual calls confirmed 168 non-default-index cases corrected; positional numerical results unchanged. Technical review, not a merged PR.
 - **PyWhy / EconML**: [PR #1103 uplift p-value review](https://github.com/py-why/EconML/pull/1103#issuecomment-8125338546) — 96 fitted testers and 288 synthetic coefficient comparisons verified the two-sided normal-tail correction; coefficients and standard errors unchanged. Technical review, not a merged PR.
