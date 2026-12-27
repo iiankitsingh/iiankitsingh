@@ -146,6 +146,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- [Meta Nevergrad #1780](https://github.com/facebookresearch/nevergrad/pull/1780#issuecomment-8124601713): exact mathematical Pareto-front and hypervolume audit of 108 configurations; 378 retained-vector errors corrected, 90 configurations unchanged.
 - [Microsoft FLAML #1756](https://github.com/microsoft/FLAML/pull/1756#issuecomment-8124504833): independent classification/regression holdout-isolation audit; 32 invalid initial trials corrected, 160 unaffected trial controls unchanged.
 - [BoTorch #3605](https://github.com/meta-pytorch/botorch/pull/3605#issuecomment-8123926272): independent constrained-sampling validation; all 3,456 repeated-coefficient samples feasible on the proposed fix, versus 827 on base, with 1,152 unchanged controls.
 - [Google DeepMind Distrax #410](https://github.com/google-deepmind/distrax/pull/410#issuecomment-8122742320): numerical mixture variance and analytic gradient audit, 1,296 cases; 122 variance corrections and all gradient controls passed.
