@@ -22,7 +22,8 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | [Parcel Evidence Desk](https://github.com/iiankitsingh/parcel-evidence-desk) | A local-first evidence review demonstration with synthetic records, reproducible receipts, and verification tests. [Optional post-entry presentation (separate branch)](https://github.com/iiankitsingh/parcel-evidence-desk/tree/post-entry/offline-report-presentation/presentation). |
 
 ## Reproducible research studies
-
+<details><summary>Expand full reproducible research studies index</summary>
+  
 [Curated research project index](https://iiankitsingh.github.io/research/) — nine reproducible research repositories, grouped by topic. [Version-pinned source manifest](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/ec9b6743dc31ace5ee10ed94ccf17daaa62a425b/research/snapshots.json): nine original commit/tree identities and 27 selected file fingerprints independently rechecked from Git objects. [Research replay map](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/f51c1d89eaf4eb8abebec6566e472f060fc60497/research/REPLAY-MAP.md) · [Verification and metadata correction](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/ec9b6743dc31ace5ee10ed94ccf17daaa62a425b/research/REPRODUCIBILITY.md).
 
 - [Construction-material escalation risk in India](https://github.com/iiankitsingh/india-construction-material-escalation): independent working paper using 48 months of official WPI data, 324 hypothetical material-price scenarios and independently reproduced results; illustrates how escalation may differ from headline inflation. [Read the paper](https://github.com/iiankitsingh/india-construction-material-escalation/blob/main/paper/india-construction-material-escalation.pdf). [Zenodo DOI](https://doi.org/10.5281/zenodo.25666535) · [Publication page](https://iiankitsingh.github.io/research/india-construction-material-escalation/). [Weight sensitivity extension](https://github.com/iiankitsingh/india-construction-material-escalation/tree/main/basket-weight-sensitivity): 324 exact bounds, 45,756 feasible vertices independently audited. [Historical forecasting backtest](https://github.com/iiankitsingh/india-construction-material-escalation/tree/main/vintage-forecast-backtest): 1,050 vintage-constrained forecasts, independent exact audit. [Observed-vintage revision audit](https://github.com/iiankitsingh/india-construction-material-escalation/tree/main/revision-risk-audit): 369 observed cell revisions, 225 basket-window comparisons, 14 sign reversals. [Material co-movement decomposition](https://github.com/iiankitsingh/india-construction-material-escalation/tree/main/material-comovement-decomposition): 129 aligned historical windows, exact covariance and signed variance allocations, six tests and Mac replay. [Strict frozen-table verification](https://github.com/iiankitsingh/india-construction-material-escalation/commit/391e1325ec3bef1fba09787d79ac75daf22c01e1): 1,260 archived source trace rows, 324 windows and all five numerical tables checked; 12 tests; original DOI, PDF and archive unchanged. [Within-window divergence](https://github.com/iiankitsingh/india-construction-material-escalation/tree/main/within-window-gap-paths): 3,672 exact prefix calculations across 324 fixed historical windows; 233 have an intermediate absolute gap greater than the terminal magnitude; nine aggregate cohorts and seven tests, exact Mac replay. Original paper unchanged; no real cost or forecasting claim. [Offline replay verifier](https://github.com/iiankitsingh/india-construction-material-escalation/commit/34713dcba423fd300d79dba4fea37264e773352f): all six analyses, 54 tests, 27 exact regenerated files.
@@ -84,6 +85,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
   - [Point-forecast ensemble](https://github.com/iiankitsingh/bike-demand-leakage-audit/tree/main/point-forecast-blend): 7,226 matched hours, adaptive historical blend MAE 54.77 versus HGB 58.14 and seasonal 60.73; seven tests and paired uncertainty analysis.
   - [Advance-planning horizon audit](https://github.com/iiankitsingh/bike-demand-leakage-audit/tree/main/advance-planning-horizon-audit): 8,389 matched hours, 24/48/168-hour forecasts with strict issue-time cutoffs; five independent tests; no robust weekly-mean MAE difference across the compared leads.
   - [Whole-day air-quality interval coverage](https://github.com/iiankitsingh/bike-demand-leakage-audit/tree/main/beijing-pm25-path-intervals): 3,216 complete station-days/77,184 hours; pooled hourly coverage 90.09% but whole-day coverage 70.09%, day-max 89.61%; seven tests and exact Mac replay. Retrospective cross-domain method comparison only.
+</details>
 
 ## Open-source contributions
 
@@ -104,13 +106,14 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**19 authored upstream pull requests are open, including three drafts** (verified 27 December 2026, 23:54 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**19 authored upstream pull requests are open, including three drafts** (verified 28 December 2026, 23:54 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
 | SHAP | [#5488](https://github.com/shap/shap/pull/5488) — reproducible offline benchmark notebook using six per-class explanation curves; fresh IPython verification | Draft |
 | Meta Ax | [#5389](https://github.com/meta/Ax/pull/5389) — restore scale invariance of coefficient of determination | Open; CLA signed |
-| Meta StyleX | [#2208](https://github.com/meta/stylex/pull/2208) — enable source maps in Babel transform | Open |
+| Meta OpenZL | [#1449](https://github.com/meta/openzl/pull/1449) — Fix one-element heap overrun in parquet graph metadata arrays | Open; CLA signed |
+ Meta StyleX | [#2208](https://github.com/meta/stylex/pull/2208) — enable source maps in Babel transform | Open |
 | Meta Facebook iOS SDK | [#4045](https://github.com/meta/facebook-ios-sdk/pull/4045) — privacy-manifest declaration for login kit | Open |
 | Meta Facebook Android SDK | [#1427](https://github.com/meta/facebook-android-sdk/pull/1427) — preserve floating-point event value | Open |
 | Adobe DA-NX | [#1212](https://github.com/adobe/da-nx/pull/1212) — improve response-status handling | Open |
