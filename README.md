@@ -101,7 +101,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**17 authored upstream pull requests are open, including one draft** (verified 27 December 2026, 08:59 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**18 authored upstream pull requests are open, including two drafts** (verified 27 December 2026, 09:55 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
@@ -118,6 +118,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | FOREST | [#739](https://github.com/mikamikasuki/forest/pull/739) — authoritative completed-run lineage; 10 related tests passed | Open; ready for review |
 | FOREST | [#740](https://github.com/mikamikasuki/forest/pull/740) — accepted artifact-bound raw verification; six SQLite acceptance tests passed | Open; ready for review |
 | FOREST | [#756](https://github.com/mikamikasuki/forest/pull/756) — reject infeasible one-pair computed hypothesis tests; 180 related tests passed; both upstream CI checks passed | Open; ready for review |
+| FOREST | [#757](https://github.com/mikamikasuki/forest/pull/757) — reject contradictory reported paired Brier direction; 75 Mac/Linux statistical-results tests and 199 related Linux checks passed (three TeX cases excluded) | Draft |
 | PyGraphistry | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — correct integer width in graph path-count computation; 25 targeted regressions passed | Draft |
 | Curated project lists | [#959](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/959) and [#3](https://github.com/Sameersribot/awesome-ai-agents-2027/pull/3) — submitted project listings | Open |
 
