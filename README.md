@@ -145,6 +145,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Google DeepMind Optax**: [comparative simplex projection review #1947](https://github.com/google-deepmind/optax/pull/1947#issuecomment-8115588944): 144 exact-uniform cases per revision across two proposed fixes and base; both fixes preserve dtype 144/144 but numerical feasibility still fails on 14/144, including pre-existing translation-invariance errors. Two exact Mac replays.
+
 - **Google DeepMind Optax**: [Muon scheduled coefficient validation #1941](https://github.com/google-deepmind/optax/pull/1941#issuecomment-8115469041): 72/72 initialization cases and 192/192 actual CPU eager/JIT gradient updates matched independent NumPy recurrence; 96 existing equal-length updates exactly unchanged. Two byte-identical replays. Technical review, not own PR.
 
 - **Xarray**: [weighted-quantile numerical review #12187](https://github.com/pydata/xarray/pull/12187#issuecomment-8115355736): 1,008 exact-rational oracle comparisons per revision on NumPy and Dask; 470 → 1,008 correct, 144 finite controls unchanged and exact repeat runs. Independent technical review.
