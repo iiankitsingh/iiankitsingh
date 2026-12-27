@@ -145,6 +145,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Nixtla StatsForecast:** [CES simulation covariance review #1376](https://github.com/Nixtla/statsforecast/pull/1376#issuecomment-8120428098) — 748 deterministic paths and 60 cross-horizon covariance configurations verified against an independent state-space oracle.
 - [Google DeepMind Distrax #411](https://github.com/google-deepmind/distrax/pull/411#issuecomment-8119878334): exact probability-mass oracle for clipped discrete distributions; 96 cases corrected, 60 remaining pre-existing float-valued TFP cases identified; 16 continuous controls unchanged.
 - [Hugging Face Accelerate #4680](https://github.com/huggingface/accelerate/pull/4680#issuecomment-8119309711): independent streaming data-loader lifecycle audit, 48 early-close/exception/nested cases corrected, 16 complete-iteration controls unchanged; exact CPU replay.
 - [Google DeepMind Chex #495](https://github.com/google-deepmind/chex/pull/495#issuecomment-8118859466): independent JAX reconstruction review across 216 InitVar/tree/JIT/gradient/vectorization cases; 12 ordinary post-init controls unchanged, exact two-run replay.
