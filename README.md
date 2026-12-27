@@ -145,6 +145,9 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Xarray**: [cross-product coordinate order review #12171](https://github.com/pydata/xarray/pull/12171#issuecomment-8115113567): 444 calls per revision; all 216 unambiguous 3D NumPy/Dask cases, 144 ambiguity-warning cases and 12 complete controls passed at proposed head; 72 separate 2D limitations unchanged. Two exact Mac replays.
+- **Apache PyIceberg**: [historical partition-spec inspection review #5058](https://github.com/apache/iceberg-python/pull/5058#issuecomment-8115113988): four real temporary catalog scenarios across two format versions and partition evolution; 36 schemas and 128 manifest-entry checks passed, with identical replay. Technical review, not own PR.
+
 - **Apple Core ML Tools**: [unique-values conversion native CPU review #2958](https://github.com/apple/coremltools/pull/2958#issuecomment-8114798484): Mac M1 finite-input counts improved 8/28 → 28/28; all-output agreement 6/28 → 15/28, residual correctness limits documented. Independent technical review, not own PR.
 
 - **Apple Core ML Tools**: [variance/std correction native CPU review #2957](https://github.com/apple/coremltools/pull/2957#issuecomment-8114457202): 24 converted ML Program models per revision on M1, 68/96 → 96/96 exact-reference comparisons within tolerance, 48 explicit correction controls unchanged; two identical replays using official 9.0 native libraries. Technical review, not own PR.
