@@ -144,6 +144,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Apple Core ML Tools**: [variance/std correction native CPU review #2957](https://github.com/apple/coremltools/pull/2957#issuecomment-8114457202): 24 converted ML Program models per revision on M1, 68/96 → 96/96 exact-reference comparisons within tolerance, 48 explicit correction controls unchanged; two identical replays using official 9.0 native libraries. Technical review, not own PR.
+
 - **Apple Core ML Tools**: [PR #2977 independent Apple Silicon CPU validation](https://github.com/apple/coremltools/pull/2977#issuecomment-8112796406) — 792 full-sparsity mask cases (176 base failures, zero at proposed head); 3,168 matched partial-sparsity comparisons unchanged. Function-level review only, not a merged PR or Core ML runtime test.
 
 - **Xarray**: [issue #12195 independent validation](https://github.com/pydata/xarray/issues/12195#issuecomment-8112635310) — reproduced the grouped-bin label failure in 24 synthetic DataArray/Dataset calls, identified a second category-access failure and an IntervalIndex edge case; two identical macOS replays. Technical evidence only; no competing PR or merge claimed.
