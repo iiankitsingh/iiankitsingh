@@ -145,7 +145,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 ### Own repositories and forks
 
 - [Magentic-UI fork PR #1](https://github.com/iiankitsingh/magentic-ui/pull/1) — merged **in my fork only**, not in Microsoft's upstream repository.
-- [Agent Cost Guard PR #2](https://github.com/iiankitsingh/agent-cost-guard/pull/2), [#3](https://github.com/iiankitsingh/agent-cost-guard/pull/3), [#4](https://github.com/iiankitsingh/agent-cost-guard/pull/4) — merged in my own repository, not counted among external merges.
+- [Agent Cost Guard PR #2](https://github.com/iiankitsingh/agent-cost-guard/pull/2), [#3](https://github.com/iiankitsingh/agent-cost-guard/pull/3), [#4](https://github.com/iiankitsingh/agent-cost-guard/pull/4) — merged in my own repository, not counted among external merges. [Draft #5](https://github.com/iiankitsingh/agent-cost-guard/pull/5) — caller-supplied token counts; 23 Python and 13 browser-script tests passed; not merged.
 
 Status checked 27 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
 
