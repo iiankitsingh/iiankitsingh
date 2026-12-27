@@ -146,6 +146,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- [Amazon GluonTS #3401](https://github.com/awslabs/gluonts/pull/3401#issuecomment-8124921267): independent backtest and metric audit across six frequencies; 72 misaligned forecast evaluations corrected, 36 unchanged controls.
 - [Meta Nevergrad #1780](https://github.com/facebookresearch/nevergrad/pull/1780#issuecomment-8124601713): exact mathematical Pareto-front and hypervolume audit of 108 configurations; 378 retained-vector errors corrected, 90 configurations unchanged.
 - [Microsoft FLAML #1756](https://github.com/microsoft/FLAML/pull/1756#issuecomment-8124504833): independent classification/regression holdout-isolation audit; 32 invalid initial trials corrected, 160 unaffected trial controls unchanged.
 - [BoTorch #3605](https://github.com/meta-pytorch/botorch/pull/3605#issuecomment-8123926272): independent constrained-sampling validation; all 3,456 repeated-coefficient samples feasible on the proposed fix, versus 827 on base, with 1,152 unchanged controls.
