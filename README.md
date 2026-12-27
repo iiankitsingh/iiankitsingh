@@ -145,6 +145,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- [Hugging Face Accelerate #4680](https://github.com/huggingface/accelerate/pull/4680#issuecomment-8119309711): independent streaming data-loader lifecycle audit, 48 early-close/exception/nested cases corrected, 16 complete-iteration controls unchanged; exact CPU replay.
 - [Google DeepMind Chex #495](https://github.com/google-deepmind/chex/pull/495#issuecomment-8118859466): independent JAX reconstruction review across 216 InitVar/tree/JIT/gradient/vectorization cases; 12 ordinary post-init controls unchanged, exact two-run replay.
 - [SHAP #5481](https://github.com/shap/shap/pull/5481#issuecomment-8118788553): independent exact hierarchical permutation oracle for coalition attributions; 140 erroneous collision rows corrected, 192 unique-name controls unchanged; two reproducible CPU runs.
 - **Hugging Face / Evaluate**: [PR #933 classification metric compatibility review](https://github.com/huggingface/evaluate/pull/933#issuecomment-8117604681) — 216 weighted/unweighted binary, multiclass and multilabel cases through the public local metric loader: 108 singleton failures corrected, 108 aggregate and array controls unchanged; exact rational oracle, direct/chunked inputs and two repeatable CPU runs. Technical review, not an authored PR.
