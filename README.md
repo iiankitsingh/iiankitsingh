@@ -99,7 +99,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-Selected authored upstream submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**17 authored upstream pull requests are open, including six drafts** (verified 27 December 2026, 07:20 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
@@ -119,9 +119,11 @@ Selected authored upstream submissions. These are **open, not merged**; a draft 
 | PyGraphistry | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — correct integer width in graph path-count computation; 25 targeted regressions passed | Draft |
 | Curated project lists | [#959](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/959) and [#3](https://github.com/Sameersribot/awesome-ai-agents-2027/pull/3) — submitted project listings | Open |
 
-[Browse authored pull requests on GitHub](https://github.com/pulls?q=is%3Apr+author%3Aiiankitsingh).
+[Browse all authored pull requests using public GitHub search](https://github.com/search?q=is%3Apr+author%3Aiiankitsingh&type=pullrequests).
 
 ### Closed without an upstream merge
+
+**One authored upstream pull request closed without merging.**
 
 - **FFmpeg Skill**: [PR #936](https://github.com/kajisho5/ffmpeg-skill/pull/936) — closed without merging the original PR. The maintainer independently incorporated the intended behavior in the v5 rewrite and credited the contribution separately below.
 
