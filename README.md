@@ -145,6 +145,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Google DeepMind Optax**: [Muon scheduled coefficient validation #1941](https://github.com/google-deepmind/optax/pull/1941#issuecomment-8115469041): 72/72 initialization cases and 192/192 actual CPU eager/JIT gradient updates matched independent NumPy recurrence; 96 existing equal-length updates exactly unchanged. Two byte-identical replays. Technical review, not own PR.
+
 - **Xarray**: [weighted-quantile numerical review #12187](https://github.com/pydata/xarray/pull/12187#issuecomment-8115355736): 1,008 exact-rational oracle comparisons per revision on NumPy and Dask; 470 → 1,008 correct, 144 finite controls unchanged and exact repeat runs. Independent technical review.
 
 - **Xarray**: [cross-product coordinate order review #12171](https://github.com/pydata/xarray/pull/12171#issuecomment-8115113567): 444 calls per revision; all 216 unambiguous 3D NumPy/Dask cases, 144 ambiguity-warning cases and 12 complete controls passed at proposed head; 72 separate 2D limitations unchanged. Two exact Mac replays.
