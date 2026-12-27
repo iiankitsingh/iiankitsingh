@@ -145,6 +145,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- [imbalanced-learn #1267](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1267#issuecomment-8121538934): independent confusion-count validation of zero-support reporting (360 corrected calls, 216 unchanged controls; weighted edge cases).
 - **Optuna:** [categorical PED-ANOVA importance review #7048](https://github.com/optuna/optuna/pull/7048#issuecomment-8120960090) — exact rational comparison of 675 categorical mixtures and 72 public importance scenarios.
 - **Nixtla StatsForecast:** [CES simulation covariance review #1376](https://github.com/Nixtla/statsforecast/pull/1376#issuecomment-8120428098) — 748 deterministic paths and 60 cross-horizon covariance configurations verified against an independent state-space oracle.
 - [Google DeepMind Distrax #411](https://github.com/google-deepmind/distrax/pull/411#issuecomment-8119878334): exact probability-mass oracle for clipped discrete distributions; 96 cases corrected, 60 remaining pre-existing float-valued TFP cases identified; 16 continuous controls unchanged.
