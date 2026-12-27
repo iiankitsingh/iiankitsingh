@@ -145,6 +145,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Microsoft / ONNX Runtime**: [PR #34975 symbolic batch-shape review](https://github.com/microsoft/onnxruntime/pull/34975#issuecomment-8116775450) — 216 paired RemovePadding graphs across three opsets and both node orders: 0/216 → 216/216 models with all ten expected shapes; 864 unaffected checks passed on both revisions, two exact replays. Source-level symbolic analysis; no native-kernel execution or authored PR claimed.
+
 - **Google DeepMind / Haiku**: [PR #929 recurrent sequence alignment review](https://github.com/google-deepmind/dm-haiku/pull/929#issuecomment-8116702951) — 192 mismatched nested sequence cases: 88 prior silent truncations and 104 late errors corrected to early validation; 24 valid controls match independent NumPy state and analytic gradients on both revisions. Two exact Mac CPU replays; technical review, not an authored or merged PR.
 
 - **Apache Arrow**: [PR #56378 column removal validation](https://github.com/apache/arrow/pull/56378#issuecomment-8116224232) — verified 2,387 cases using the pinned Python-compatible method bodies with real PyArrow 27.0.0 native operations; 1,932 repeated-name cases corrected, 455 unique-name controls unchanged, plus 27 scalar/missing/ambiguous controls. Two exact replays; independent technical review, not an authored PR or native-main build.
