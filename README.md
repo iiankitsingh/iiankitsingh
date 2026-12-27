@@ -145,6 +145,8 @@ Status checked 27 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **Xarray**: [weighted-quantile numerical review #12187](https://github.com/pydata/xarray/pull/12187#issuecomment-8115355736): 1,008 exact-rational oracle comparisons per revision on NumPy and Dask; 470 → 1,008 correct, 144 finite controls unchanged and exact repeat runs. Independent technical review.
+
 - **Xarray**: [cross-product coordinate order review #12171](https://github.com/pydata/xarray/pull/12171#issuecomment-8115113567): 444 calls per revision; all 216 unambiguous 3D NumPy/Dask cases, 144 ambiguity-warning cases and 12 complete controls passed at proposed head; 72 separate 2D limitations unchanged. Two exact Mac replays.
 - **Apache PyIceberg**: [historical partition-spec inspection review #5058](https://github.com/apache/iceberg-python/pull/5058#issuecomment-8115113988): four real temporary catalog scenarios across two format versions and partition evolution; 36 schemas and 128 manifest-entry checks passed, with identical replay. Technical review, not own PR.
 
