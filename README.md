@@ -40,6 +40,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 - [Variance offset conformance](https://github.com/iiankitsingh/integer-boundary-conformance-lab/tree/main/variance-offset-conformance): 8,640 exact-oracle engine checks, zero threshold exceedances in exact centered controls; six tests and independent Mac audit, documented platform effects.
 
 - [Procedural Visual Grounding Pilot](https://github.com/iiankitsingh/procedural-visual-grounding-pilot): 558 original synthetic images, masks and a held-out visual pointing robustness evaluation.
+  - [Community-feedback replication](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/07b8011413f86ecbf355ca148115b4d2390cd546/community-rival-replication): independently reproduced [John6666's public technical feedback](https://discuss.huggingface.co/t/feedback-requested-diagnosing-robustness-failures-in-synthetic-visual-pointing/194580/2); 576 archived synthetic images, 480 matched rival intervention pairs and 120 area controls. Exact Linux/Mac replay and 7 focused tests. Credit to the forum contributor; no coauthorship or peer-review claim.
   - [Retrospective confidence calibration](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/tree/main/confidence-calibration-audit): 1,728 frozen fictional scenes, development-only estimates, 90 exact group summaries. Margin-bin Brier .0513 vs constant .1776 at empirical mix; joint shifts and reweighting worsen calibration. Linux strict and Mac exact archived-angle replay, 13 tests. No real-world claim.
   - [Frozen benchmark validation correction](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/commit/75d66ecbb721048d2b74fd1db311c882e18bfc93): all 1,697 original checksums preserved and verified against the correct historical README, 32 root tests, 13 focused extension tests and original 558-image audit locally reproduced on Linux and Mac.
   - [Scoring-reference reproducibility upgrade](https://github.com/iiankitsingh/procedural-visual-grounding-pilot/commit/88646b33c4b4bd0d5e1d67abda3d8eda64f461b7): exact annotation and visible-mask fingerprints; 26 tests and unchanged frozen baseline scores.
@@ -100,7 +101,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**17 authored upstream pull requests are open, including six drafts** (verified 27 December 2026, 07:20 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**17 authored upstream pull requests are open, including one draft** (verified 27 December 2026, 08:59 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
@@ -112,11 +113,11 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | Grafana MCP | [#2011](https://github.com/grafana/mcp-grafana/pull/2011) — preserve integration query parameter | Open |
 | Hermes Agent | [#174263](https://github.com/NousResearch/hermes-agent/pull/174263) — gateway model-metadata recovery | Open |
 | Knolo Core | [#3869](https://github.com/HiveForensics-AI/knolo-core/pull/3869) — pinned local Zencoder integration and published-server smoke test | Open |
-| FOREST | [#737](https://github.com/mikamikasuki/forest/pull/737) — train/test split identity consistency; 119 related tests passed | Draft |
-| FOREST | [#738](https://github.com/mikamikasuki/forest/pull/738) — reject ambiguous duplicate-key research metrics; 36 related tests passed | Draft |
-| FOREST | [#739](https://github.com/mikamikasuki/forest/pull/739) — authoritative completed-run lineage; 10 related tests passed | Draft |
-| FOREST | [#740](https://github.com/mikamikasuki/forest/pull/740) — accepted artifact-bound raw verification; six SQLite acceptance tests passed | Draft |
-| FOREST | [#756](https://github.com/mikamikasuki/forest/pull/756) — reject infeasible one-pair computed hypothesis tests; 180 related tests passed; both upstream CI checks passed | Draft |
+| FOREST | [#737](https://github.com/mikamikasuki/forest/pull/737) — train/test split identity consistency; 119 related tests passed | Open; ready for review |
+| FOREST | [#738](https://github.com/mikamikasuki/forest/pull/738) — reject ambiguous duplicate-key research metrics; 36 related tests passed | Open; ready for review |
+| FOREST | [#739](https://github.com/mikamikasuki/forest/pull/739) — authoritative completed-run lineage; 10 related tests passed | Open; ready for review |
+| FOREST | [#740](https://github.com/mikamikasuki/forest/pull/740) — accepted artifact-bound raw verification; six SQLite acceptance tests passed | Open; ready for review |
+| FOREST | [#756](https://github.com/mikamikasuki/forest/pull/756) — reject infeasible one-pair computed hypothesis tests; 180 related tests passed; both upstream CI checks passed | Open; ready for review |
 | PyGraphistry | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — correct integer width in graph path-count computation; 25 targeted regressions passed | Draft |
 | Curated project lists | [#959](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/959) and [#3](https://github.com/Sameersribot/awesome-ai-agents-2027/pull/3) — submitted project listings | Open |
 
