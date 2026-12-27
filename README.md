@@ -1,4 +1,4 @@
-<img src="profile-banner.svg" width="1200" alt="Ankit Singh — software, research and property. Build, verify, share." />
+<img src="profile-banner.svg" width="1200" alt="Ankit Singh — software, open source and reproducible research. Build, verify, share." />
 
 [PROJECTS](#selected-projects) · [RESEARCH](#reproducible-research-studies) · [OPEN SOURCE](#open-source-contributions) · [WRITING](#engineering-writing)
 
