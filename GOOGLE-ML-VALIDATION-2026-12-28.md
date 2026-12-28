@@ -75,3 +75,13 @@ Status: independently validated follow-up candidate, not submitted or merged ups
 - Exact head test module plus 12 independent targeted regression cases: head 28 pass/12 fail; follow-up **40/40 pass**. Byte-identical report repeats SHA-256: 0e0a2a774512082b42a584b5e7e700e1eaeb4b8a224b4a7e6470f31895f6f3c1; private patch SHA-256: 3ec4a0e7ea28e474c8d674730b959d7806651587dec74e6ac74d5b8703e6d9a8 (exact dry apply verified).
 
 Scope: this prevents inactive primal contamination; it does not define normalized adversarial updates on active zero-gradient steps, and does not establish meta-gradient or accelerator behavior. No full Optax suite claim. Independent follow-up prepared, not submitted or merged upstream; original patch author retains credit.
+
+## Subsequent validation: Etils near-parallel angles
+
+[Google etils PR #868](https://github.com/google/etils/pull/868), upstream author mangeshraut712. [Base f88b3d00](https://github.com/google/etils/commit/f88b3d000dde31cbaaa49865b793d2e8c7a33cf0) vs [head a1028bef](https://github.com/google/etils/commit/a1028befb6e627d3c4c98aef906fd6516491fbe7). Exact target source, tests and supporting norm helper blobs verified; Etils 1.15.0, NumPy 2.5.5, JAX 0.12.2 CPU.
+
+- The original vector-rescaling patch corrects overflow, but squared cross-norm components can still underflow for nearly parallel vectors. A separate local follow-up scales the cross product before computing its norm, then restores the scale. For example, float16 vectors [1,0,0] and [1,2^-14,0] have a nonzero representable angle yet both base and head returned zero.
+- 14,580 deterministic observations per revision with independent long-double reference evaluated on quantized inputs: 11,664 near-parallel axis-oriented cases and 2,916 controls, float16/32/64, NumPy and JAX eager/JIT, both keepdims settings. Three-ULP output tolerance with positive expectations required to remain nonzero. Near-parallel matches: base 7,416/11,664, head 7,344/11,664, private follow-up **11,664/11,664**. Incorrect zeros at the head: 4,320; follow-up zero. All 2,916 head controls preserved; output shape/dtype preserved.
+- Selected repo tests using actual source and a NumPy/JAX-only test harness (TensorFlow/PyTorch absent): head 27 pass/8 fail, follow-up **35 pass**. Two byte-identical reports SHA-256: f687cf531b21721289b8c45209d5dfe150125e77cddd844be6ef9ce6a1bbfdad. Candidate patch SHA-256: 030516f1194b5a9e7b30bd946e146eebf1dc491aaaae77e8deffac1ea11b4eff (exact dry apply verified).
+
+Scope: deterministic axis-oriented perturbations, not arbitrary cancellation, gradient behavior, TensorFlow/PyTorch, accelerators or full suite. Prepared independently, not submitted or merged upstream. Original patch credit remains with the upstream author.
