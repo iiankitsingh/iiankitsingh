@@ -236,7 +236,7 @@ The items in this review section are public research feedback and technical inve
 
 ### Independent validation research (not submitted upstream)
 
-- [Google-backed numerical and dataset validation, December 28–29](GOOGLE-ML-VALIDATION-2026-12-28.md): fourteen independent, source-pinned CPU investigations (as of 29 December 2026, 02:35 IST; ongoing) across RLax, Optax, Flax, JAX, Distrax, TensorFlow Datasets, Grain, DeepMind Tree and Etils. Published portfolio research; upstream patches authored by other contributors. Not submitted, merged, or co-authored upstream.
+- [Google-backed numerical and dataset validation, December 28–29](GOOGLE-ML-VALIDATION-2026-12-28.md): seventeen independent, source-pinned CPU investigations (as of 29 December 2026, 04:06 IST; ongoing) across RLax, Optax, Flax, JAX, Distrax, TensorFlow Datasets, Grain, DeepMind Tree, Etils, TimesFM and Haiku. Published portfolio research; upstream patches authored by other contributors. Not submitted, merged, or co-authored upstream.
 
 ## Engineering writing
 
