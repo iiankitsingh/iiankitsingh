@@ -27,3 +27,11 @@ The pinned revisions identify the actual target source checked. Report digests i
 ## Status and attribution
 
 All results are conditional on recorded source and dependencies. Evidence and proposed follow-ups are separate from upstream submissions and remain subject to the project's contributor rules and applicable personal agreement. Upstream authors retain credit. **No authored upstream PR, merge, or co-authorship is claimed for these investigations.**
+
+## Subsequent validation: TensorFlow Datasets CLI startup
+
+[TFDS PR #11269](https://github.com/tensorflow/datasets/pull/11269), upstream author XYAskWhy. Pinned [base 252301af](https://github.com/tensorflow/datasets/commit/252301af4a62f264bddf16491fd0bfe57db8140f) vs [head 642e3ff8](https://github.com/tensorflow/datasets/commit/642e3ff8b53a4589d2c81fa625071a641e25baad).
+
+Independent validation on the TFDS 4.9.10 supporting package using exact, Git-blob-verified CLI source overlays and SimpleParsing 0.1.10, with TensorFlow, Apache Beam and mlcroissant genuinely absent. **0/17 → 17/17** fresh subprocess command scenarios meet expected behavior. These cover version, help/full help, four subcommand help calls, five dry-run parameter forms, expected invalid-command parser rejection, no-command help, and three real local dataset scaffolds. The original CLI eagerly attempts TensorFlow through its converter type alias. Fourteen head startup/parser controls have no optional-dependency lookups; each of three successful scaffold commands merely probes TensorFlow availability and generates eight files, including three syntax-checked Python files. No dataset conversion, training, network dataset download or full upstream suite claimed. Two byte-identical report replays, SHA-256: 3fae12f72dcf5685b7d0ac9bcc8c09108ad8d0798e3fd0707870174d9221bfd6.
+
+Status: independently validated, not submitted upstream. Original author retains patch credit.
