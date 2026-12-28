@@ -116,7 +116,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**15 authored upstream pull requests are open, including one draft** (verified 29 December 2026, 00:40 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**15 authored upstream pull requests are open, including one draft** (verified 29 December 2026, 00:53 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
@@ -236,7 +236,7 @@ The items in this review section are public research feedback and technical inve
 
 ### Independent validation research (not submitted upstream)
 
-- [Google-backed numerical and dataset validation, December 28–29](GOOGLE-ML-VALIDATION-2026-12-28.md): eight independent, source-pinned CPU investigations across RLax, Optax, Flax, JAX, Distrax and TensorFlow Datasets. Published portfolio research; upstream patches authored by other contributors. Not submitted, merged, or co-authored upstream.
+- [Google-backed numerical and dataset validation, December 28–29](GOOGLE-ML-VALIDATION-2026-12-28.md): ten independent, source-pinned CPU investigations (as of 29 December 2026, 00:53 IST; ongoing) across RLax, Optax, Flax, JAX, Distrax and TensorFlow Datasets. Published portfolio research; upstream patches authored by other contributors. Not submitted, merged, or co-authored upstream.
 
 ## Engineering writing
 
