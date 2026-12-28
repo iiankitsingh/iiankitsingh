@@ -96,7 +96,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Merged upstream pull requests
 
-**7 confirmed upstream merges in 5 repositories.** These were merged by upstream maintainers, not merely submitted.
+**13 confirmed upstream merges in 5 repositories.** These were merged by upstream maintainers, not merely submitted.
 
 | Project | Merged contribution |
 | --- | --- |
@@ -104,13 +104,19 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | [FOREST](https://github.com/mikamikasuki/forest) | [#673](https://github.com/mikamikasuki/forest/pull/673) — exact integer objective comparisons. |
 | FOREST | [#674](https://github.com/mikamikasuki/forest/pull/674) — record explicit input provenance receipts. |
 | FOREST | [#675](https://github.com/mikamikasuki/forest/pull/675) — prevent historical verification from replacing current producer verdicts. |
+| FOREST | [#737](https://github.com/mikamikasuki/forest/pull/737) — train/test split identity consistency; 119 related tests passed |
+| FOREST | [#738](https://github.com/mikamikasuki/forest/pull/738) — reject ambiguous duplicate-key research metrics; 36 related tests passed |
+| FOREST | [#739](https://github.com/mikamikasuki/forest/pull/739) — authoritative completed-run lineage; 10 related tests passed |
+| FOREST | [#740](https://github.com/mikamikasuki/forest/pull/740) — accepted artifact-bound raw verification; six SQLite acceptance tests passed |
+| FOREST | [#756](https://github.com/mikamikasuki/forest/pull/756) — reject infeasible one-pair computed hypothesis tests; 180 related tests passed; both upstream CI checks passed |
+| FOREST | [#757](https://github.com/mikamikasuki/forest/pull/757) — reject contradictory reported paired Brier direction; 75 Mac/Linux statistical-results tests and 199 related Linux checks passed (three TeX cases excluded) |
 | [Lipi Figma](https://github.com/pixel-culture/lipi-figma) | [#5](https://github.com/pixel-culture/lipi-figma/pull/5) — fractional currency and delivery-time localization regressions. |
 | [Lipi Skill](https://github.com/not-krishna/lipi-skill) | [#12](https://github.com/not-krishna/lipi-skill/pull/12) — worked Maharashtra Marathi property-search audit with format and placeholder validation. |
 | [PyGraphistry](https://github.com/graphistry/pygraphistry) | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — integer-width correction for graph path counts; [merged by upstream](https://github.com/graphistry/pygraphistry/commit/ec736151ff14967a33e2cf746a59ac615df0b095) on 28 December 2026. |
 
 ### Open submitted pull requests
 
-**20 authored upstream pull requests are open, including one draft** (verified 28 December 2026, 09:00 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**15 authored upstream pull requests are open, including one draft** (verified 28 December 2026, 20:56 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
@@ -126,12 +132,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | Grafana MCP | [#2011](https://github.com/grafana/mcp-grafana/pull/2011) — preserve integration query parameter | Open |
 | Hermes Agent | [#174263](https://github.com/NousResearch/hermes-agent/pull/174263) — gateway model-metadata recovery | Open |
 | Knolo Core | [#3869](https://github.com/HiveForensics-AI/knolo-core/pull/3869) — pinned local Zencoder integration and published-server smoke test | Open |
-| FOREST | [#737](https://github.com/mikamikasuki/forest/pull/737) — train/test split identity consistency; 119 related tests passed | Open; ready for review |
-| FOREST | [#738](https://github.com/mikamikasuki/forest/pull/738) — reject ambiguous duplicate-key research metrics; 36 related tests passed | Open; ready for review |
-| FOREST | [#739](https://github.com/mikamikasuki/forest/pull/739) — authoritative completed-run lineage; 10 related tests passed | Open; ready for review |
-| FOREST | [#740](https://github.com/mikamikasuki/forest/pull/740) — accepted artifact-bound raw verification; six SQLite acceptance tests passed | Open; ready for review |
-| FOREST | [#756](https://github.com/mikamikasuki/forest/pull/756) — reject infeasible one-pair computed hypothesis tests; 180 related tests passed; both upstream CI checks passed | Open; ready for review |
-| FOREST | [#757](https://github.com/mikamikasuki/forest/pull/757) — reject contradictory reported paired Brier direction; 75 Mac/Linux statistical-results tests and 199 related Linux checks passed (three TeX cases excluded) | Open |
+| Microsoft PnP | [#1077](https://github.com/pnp/script-samples/pull/1077) — clarify six repeated gallery descriptions; 13 unit tests and full site build passed | Open |
 | Curated project lists | [#959](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/959) and [#3](https://github.com/Sameersribot/awesome-ai-agents-2027/pull/3) — submitted project listings | Open |
 
 [Browse all authored pull requests using public GitHub search](https://github.com/search?q=is%3Apr+author%3Aiiankitsingh&type=pullrequests).
