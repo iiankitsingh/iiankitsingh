@@ -1,0 +1,29 @@
+# Independent numerical and dataset validation — December 28–29, 2026
+
+Portfolio research note: independent, tool-assisted CPU investigations of eight pending Google-backed open-source patches. The original PRs are authored by the contributors named below. These results are not upstream submissions, accepted PRs, co-authorship or institutional affiliation. All eight were open when rechecked December 29 at 00:24 IST.
+
+The pinned revisions identify the actual target source checked. Report digests identify saved repeatable results, not upstream CI or commit hashes. Tests exercise extracted target functions or pinned modules with released dependencies; no full native build, GPU/TPU or production-system claim.
+
+| Upstream PR and author | Base → tested head | Independent evidence |
+| --- | --- | --- |
+| [RLax #207](https://github.com/google-deepmind/rlax/pull/207), Guntas07 | [036c859d](https://github.com/google-deepmind/rlax/commit/036c859d6be16659db1dce7e4381431149a8eed3) → [9ebba9a8](https://github.com/google-deepmind/rlax/commit/9ebba9a85fbb2e5415798fd011c67fe29d487961) | 906 matched cases per revision: 38 wrong-shaped invalid results corrected, 226 valid controls unchanged. |
+| [Optax #1970](https://github.com/google-deepmind/optax/pull/1970), Lukelaitw | [ca1031f5](https://github.com/google-deepmind/optax/commit/ca1031f592deb4cd8ba51fe73c880c1965e1cb7e) → [ae60a9ce](https://github.com/google-deepmind/optax/commit/ae60a9ce0a74a33b9f8c5bb263e1356167c65550) | 117 matched forward/reduction and analytic gradient checks per revision: 86 former errors corrected and 31 valid controls unchanged. |
+| [Flax #5717](https://github.com/google/flax/pull/5717), ChinmayShringi | [0cd5f1fa](https://github.com/google/flax/commit/0cd5f1fae8df4b72833ecb2d3d8ab966ac62a811) → [eb785ec9](https://github.com/google/flax/commit/eb785ec96e75ef1ac75453d11c8eb5f5847a5f06) | 640 cases per revision; 480 type errors corrected, 160 controls unchanged, independent NumPy float32 oracle. |
+| [JAX #43766](https://github.com/jax-ml/jax/pull/43766), AmalBajpayee09 | [49d46799](https://github.com/jax-ml/jax/commit/49d467990219e6c68589a19857be2e4772061e5d) → [4f1a831f](https://github.com/jax-ml/jax/commit/4f1a831f2c8b97cde5427622e245cd7d42749fc0) | 5,320 matched cases with an 80-digit Decimal Poisson CDF oracle: 168 corrections, 5,132 unchanged successful controls and 20 pre-existing negative-subnormal discrepancies. |
+| [Distrax #409](https://github.com/google-deepmind/distrax/pull/409), Guntas07 | [41d0da58](https://github.com/google-deepmind/distrax/commit/41d0da58e81294a9e36800e3e77a7a5c9cf57ff5) → [41b7f7fe](https://github.com/google-deepmind/distrax/commit/41b7f7fe76e1462bdb67930e691c032a2e5de2b2) | Strict promotion introduced 58 errors, including 52 formerly passing. Separate unsubmitted follow-up: all 156 matrix cases within one ULP, five focused tests pass; selected module 127 pass, 7 unrelated failures, 16 skips. |
+| [RLax #208](https://github.com/google-deepmind/rlax/pull/208), Guntas07 | [036c859d](https://github.com/google-deepmind/rlax/commit/036c859d6be16659db1dce7e4381431149a8eed3) → [d26a10c6](https://github.com/google-deepmind/rlax/commit/d26a10c66779c886c03a9e9d1e8fb549a68df055) | 1,832 cases per revision; 636 value inaccuracies corrected, 72 value/44 gradient discrepancies remain. Unsubmitted half-precision follow-up fixes 12 value and 12 gradient discrepancies with 360 controls unchanged; 14 focused tests pass, 2 skip. Other residual discrepancies remain. |
+| [TensorFlow Datasets #11268](https://github.com/tensorflow/datasets/pull/11268), Aarush2099 | [252301af](https://github.com/tensorflow/datasets/commit/252301af4a62f264bddf16491fd0bfe57db8140f) → [a3c967ad](https://github.com/tensorflow/datasets/commit/a3c967adc702aeb11a5d39d6e921f7663d58b8e5) | 95 synthetic compressed XML pages using native mwxml 0.3.8 and mwparserfromhell 0.7.3: 28 unwanted marked redirects removed, 24 normal articles unchanged; author fixture also verified. Filtered-record changes warrant consideration of a major builder version under the [official versioning guidance](https://www.tensorflow.org/datasets/datasets_versioning). Not a full Beam build. |
+| [Optax #1972](https://github.com/google-deepmind/optax/pull/1972), afatania09 | [ca1031f5](https://github.com/google-deepmind/optax/commit/ca1031f592deb4cd8ba51fe73c880c1965e1cb7e) → [d140f3a5](https://github.com/google-deepmind/optax/commit/d140f3a56389c34c80533411d7064a233fde4c1f) | 3,312 scalar and 3,312 broadcast cases per revision, four numeric precisions, eager/JIT and standard/strict promotion. 32 matching-infinite losses corrected in each matrix; 3,024 finite scalar cases unchanged. Twelve finite JIT broadcast results differ by one ULP. Label derivative at matching infinity changes from signed infinity to zero; classical derivative undefined there, so this is a boundary convention question, not a claimed defect. |
+
+## Recorded report SHA-256 digests
+
+- RLax #207: abf0865f50d2e3fa63cd82f8ac86932b69e8e267d113257d4638b961711220f6
+- JAX #43766: 0b307ae6adce56079a818103ee395a82803e8a63c24b1654953fffde7a8c2a90
+- Distrax #409: b52445a3a1dbea116a5557d52f5bad720d037b1d231aa9f41b3f561ee245238a
+- RLax #208: bdb5a67adeda266d04e02c557dd848568f0b9f045808362022d8f59cc47f41a2
+- TFDS #11268: 066bed47365cd4d42ec86661f8a85c59ac1201809b15da556ec14151a1ef344f
+- Optax #1972: 8b63bb581f35a98b7d407ac6c5ade7aeeb4fcb2de3dc7f1ea1986ec648c13cb8
+
+## Status and attribution
+
+All results are conditional on recorded source and dependencies. Evidence and proposed follow-ups are separate from upstream submissions and remain subject to the project's contributor rules and applicable personal agreement. Upstream authors retain credit. **No authored upstream PR, merge, or co-authorship is claimed for these investigations.**
