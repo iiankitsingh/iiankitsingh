@@ -155,6 +155,8 @@ Status checked 28 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
+- **MemSkill / agent-memory research survey**: [maintainer-requested source review](https://github.com/YuxingLu613/awesome-agentic-evolution/pull/64#issuecomment-8138611364) — separated per-trace memory, reusable skills and learned selector parameters; clarified transfer evidence and ablation scope. Source review only, no experiments or authorship claimed.
+
 - **Lightning TorchMetrics**: [PR #3833 mixed-precision regression](https://github.com/Lightning-AI/torchmetrics/pull/3833#issuecomment-8128208218) — 750 numerical cases per revision, two focused tests and a verified dtype-promotion correction shared with the author. Not a merged PR.
 - **Whisper / speech transcription**: [PR #2988 subtitle precision review](https://github.com/openai/whisper/pull/2988#issuecomment-8127625930) — 672 actual SRT/VTT writer cases, 384 corrections; four verified hour-rollover regression tests contributed to the discussion. Not a merged PR.
 - **Google GNM / numerical modeling**: [PR #416 matrix scaling review](https://github.com/google/GNM/pull/416#issuecomment-8127539593) — 1,008 synthetic bases; 494 warning cases eliminated, including 224 overcomplete bases; verified additional regression input. Technical review, not a merged PR.
