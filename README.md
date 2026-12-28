@@ -155,7 +155,7 @@ Status checked 28 December 2026. Development work includes automated assistance;
 
 ### Research engineering and technical reviews
 
-- **MemSkill / agent-memory research survey**: [maintainer-requested source review](https://github.com/YuxingLu613/awesome-agentic-evolution/pull/64#issuecomment-8138611364) — separated per-trace memory, reusable skills and learned selector parameters; clarified transfer evidence and ablation scope. Source review only, no experiments or authorship claimed.
+- **MemSkill / agent-memory research survey**: [maintainer-requested source review](https://github.com/YuxingLu613/awesome-agentic-evolution/pull/64#issuecomment-8138611364) — separated per-trace memory, reusable skills and learned selector parameters; clarified transfer evidence and ablation scope. [The PR author incorporated the findings](https://github.com/YuxingLu613/awesome-agentic-evolution/pull/64#issuecomment-8140586918) in commit `77a828d`; source review only, no experiments or authorship claimed.
 
 - **Lightning TorchMetrics**: [PR #3833 mixed-precision regression](https://github.com/Lightning-AI/torchmetrics/pull/3833#issuecomment-8128208218) — 750 numerical cases per revision, two focused tests and a verified dtype-promotion correction shared with the author. Not a merged PR.
 - **Whisper / speech transcription**: [PR #2988 subtitle precision review](https://github.com/openai/whisper/pull/2988#issuecomment-8127625930) — 672 actual SRT/VTT writer cases, 384 corrections; four verified hour-rollover regression tests contributed to the discussion. Not a merged PR.
@@ -194,7 +194,7 @@ Status checked 28 December 2026. Development work includes automated assistance;
 - **Xarray**: [weighted-quantile numerical review #12187](https://github.com/pydata/xarray/pull/12187#issuecomment-8115355736): 1,008 exact-rational oracle comparisons per revision on NumPy and Dask; 470 → 1,008 correct, 144 finite controls unchanged and exact repeat runs. Independent technical review.
 
 - **Xarray**: [cross-product coordinate order review #12171](https://github.com/pydata/xarray/pull/12171#issuecomment-8115113567): 444 calls per revision; all 216 unambiguous 3D NumPy/Dask cases, 144 ambiguity-warning cases and 12 complete controls passed at proposed head; 72 separate 2D limitations unchanged. Two exact Mac replays.
-- **Apache PyIceberg**: [historical partition-spec inspection review #5058](https://github.com/apache/iceberg-python/pull/5058#issuecomment-8115113988): four real temporary catalog scenarios across two format versions and partition evolution; 36 schemas and 128 manifest-entry checks passed, with identical replay. Technical review, not own PR.
+- **Apache PyIceberg**: [historical partition-spec inspection review #5058](https://github.com/apache/iceberg-python/pull/5058#issuecomment-8115113988): four real temporary catalog scenarios across two format versions and partition evolution; 36 schemas and 128 manifest-entry checks passed, with identical replay. Technical review, not own PR. [Reference fixture #4998](https://github.com/apache/iceberg-python/issues/4998#issuecomment-8144586830): 28/28 checks across two snapshots; follow-up scope proposed, awaiting maintainer agreement.
 
 - **Apple Core ML Tools**: [unique-values conversion native CPU review #2958](https://github.com/apple/coremltools/pull/2958#issuecomment-8114798484): Mac M1 finite-input counts improved 8/28 → 28/28; all-output agreement 6/28 → 15/28, residual correctness limits documented. Independent technical review, not own PR.
 
