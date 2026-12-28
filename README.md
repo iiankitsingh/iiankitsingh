@@ -96,7 +96,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Merged upstream pull requests
 
-**6 confirmed upstream merges in 4 repositories.** These were merged by upstream maintainers, not merely submitted.
+**7 confirmed upstream merges in 5 repositories.** These were merged by upstream maintainers, not merely submitted.
 
 | Project | Merged contribution |
 | --- | --- |
@@ -106,10 +106,11 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | FOREST | [#675](https://github.com/mikamikasuki/forest/pull/675) — prevent historical verification from replacing current producer verdicts. |
 | [Lipi Figma](https://github.com/pixel-culture/lipi-figma) | [#5](https://github.com/pixel-culture/lipi-figma/pull/5) — fractional currency and delivery-time localization regressions. |
 | [Lipi Skill](https://github.com/not-krishna/lipi-skill) | [#12](https://github.com/not-krishna/lipi-skill/pull/12) — worked Maharashtra Marathi property-search audit with format and placeholder validation. |
+| [PyGraphistry](https://github.com/graphistry/pygraphistry) | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — integer-width correction for graph path counts; [merged by upstream](https://github.com/graphistry/pygraphistry/commit/ec736151ff14967a33e2cf746a59ac615df0b095) on 28 December 2026. |
 
 ### Open submitted pull requests
 
-**21 authored upstream pull requests are open, including one draft** (verified 28 December 2026, 01:52 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**20 authored upstream pull requests are open, including one draft** (verified 28 December 2026, 09:00 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
@@ -131,7 +132,6 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | FOREST | [#740](https://github.com/mikamikasuki/forest/pull/740) — accepted artifact-bound raw verification; six SQLite acceptance tests passed | Open; ready for review |
 | FOREST | [#756](https://github.com/mikamikasuki/forest/pull/756) — reject infeasible one-pair computed hypothesis tests; 180 related tests passed; both upstream CI checks passed | Open; ready for review |
 | FOREST | [#757](https://github.com/mikamikasuki/forest/pull/757) — reject contradictory reported paired Brier direction; 75 Mac/Linux statistical-results tests and 199 related Linux checks passed (three TeX cases excluded) | Open |
-| PyGraphistry | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — correct integer width in graph path-count computation; 25 targeted regressions passed | Open; [maintainer independently verified the fix and is handling integration](https://github.com/graphistry/pygraphistry/pull/3084#issuecomment-8130462351) |
 | Curated project lists | [#959](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/959) and [#3](https://github.com/Sameersribot/awesome-ai-agents-2027/pull/3) — submitted project listings | Open |
 
 [Browse all authored pull requests using public GitHub search](https://github.com/search?q=is%3Apr+author%3Aiiankitsingh&type=pullrequests).
@@ -151,7 +151,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 - [Magentic-UI fork PR #1](https://github.com/iiankitsingh/magentic-ui/pull/1) — merged **in my fork only**, not in Microsoft's upstream repository.
 - [Agent Cost Guard PR #2](https://github.com/iiankitsingh/agent-cost-guard/pull/2), [#3](https://github.com/iiankitsingh/agent-cost-guard/pull/3), [#4](https://github.com/iiankitsingh/agent-cost-guard/pull/4) — merged in my own repository, not counted among external merges. [Draft #5](https://github.com/iiankitsingh/agent-cost-guard/pull/5) — caller-supplied token counts; 23 Python and 13 browser-script tests passed; not merged.
 
-Status checked 27 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
+Status checked 28 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
 
 ### Research engineering and technical reviews
 
@@ -214,7 +214,7 @@ Status checked 27 December 2026. Development work includes automated assistance;
 - **Microsoft / MarkItDown**: [PR #3157 spreadsheet conversion review](https://github.com/microsoft/markitdown/pull/3157#issuecomment-8111431613) — verified that merged group labels are preserved, but automatic expansion can duplicate a synthetic invoice’s numeric total (250 to 500); nine assertions and two focused tests passed; [two requested regression tests](https://github.com/microsoft/markitdown/pull/3157#issuecomment-8125333979) clarify the duplicated numeric total and preserve unmerged blanks. Technical review, not a merged PR.
 - **Google DeepMind / Optax**: [PR #1890 optimizer compatibility review](https://github.com/google-deepmind/optax/pull/1890#issuecomment-8111505534) — seven upstream monitoring tests passed; 45 independent state-contract observations across head, base and current main reproduced a keyed-measurement parameter-mapping limitation. Scoped CPU technical review, not an authored or merged PR.
 - **FOREST statistical validation**: [PR #689 technical review](https://github.com/mikamikasuki/forest/pull/689#issuecomment-8090378583) — reproduced an asymmetric seed-support edge case and verified a minimal rejection condition.
-- **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — reproduced numerical path-count behavior and prepared the draft fix listed in the open submissions section.
+- **Graphistry / PyGraphistry**: [Issue #3083](https://github.com/graphistry/pygraphistry/issues/3083) — reproduced numerical path-count behavior and prepared the fix subsequently merged upstream as [PR #3084](https://github.com/graphistry/pygraphistry/pull/3084).
 - **Microsoft PyRIT — technical research feedback (not a PR):** contributed feedback on scorer reliability; the issue reporter acknowledged the suggestion.
 - **OLMo-Eval (Allen Institute) — research comments:** [Omniscience grading](https://github.com/allenai/olmo-eval/issues/611#issuecomment-8084707921), [task-clustered benchmark uncertainty](https://github.com/allenai/olmo-eval/pull/658#issuecomment-8086560932), [repeat-finalization uncertainty](https://github.com/allenai/olmo-eval/pull/621#issuecomment-8087068733), [nested suite aggregation](https://github.com/allenai/olmo-eval/pull/659#issuecomment-8087932665), [CharXiv configuration identity](https://github.com/allenai/olmo-eval/pull/648#issuecomment-8088243272), [system-turn template fallback](https://github.com/allenai/olmo-eval/pull/661#issuecomment-8088006166), and [RoPE registry lifetime](https://github.com/allenai/olmo-eval/pull/656#issuecomment-8096714992) — reproduced numerical and evaluation edge cases and shared testable findings with the project. The RoPE review reproduced a model-load failure with Transformers 5.27.1 and CPU PyTorch using a tiny local Qwen3.5 checkpoint. The #658 author [agreed with the paired-test points](https://github.com/allenai/olmo-eval/pull/658#issuecomment-8089619536) and offered future regression-test coordination after maintainer review.
 - **OLMo-Core (Allen Institute)**: [PR #1018 scheduler review](https://github.com/allenai/Olmo-core/pull/1018#issuecomment-8091040560) — reproduced a scalar horizon/zero-duration regression and tested a minimal guard. The author [credited the finding and implemented the guard with regression tests](https://github.com/allenai/Olmo-core/pull/1018#issuecomment-8094567812); the PR remains open. [PR #1025 loss-mask review](https://github.com/allenai/Olmo-core/pull/1025#issuecomment-8091109213) — independently reproduced padding-dependent supervision with actual CPU PyTorch; left/right and standalone controls documented. The author [independently reproduced the observation](https://github.com/allenai/Olmo-core/pull/1025#issuecomment-8091606134). The author [subsequently narrowed the regression tests](https://github.com/allenai/Olmo-core/pull/1025#issuecomment-8095376113) and reported 94 targeted CPU tests passed; the production-loss question remains a separate follow-up. [PR #970 cache cleanup review](https://github.com/allenai/Olmo-core/pull/970#issuecomment-8091974987) — reproduced concurrent file-removal and dangling-symlink edge cases with an isolated filesystem harness. The contributor [confirmed both findings and implemented fixes](https://github.com/allenai/Olmo-core/pull/970#issuecomment-8099436838), reporting ten targeted tests passed; the PR remains open.
