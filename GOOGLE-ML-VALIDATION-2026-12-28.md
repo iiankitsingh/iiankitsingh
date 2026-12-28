@@ -55,3 +55,13 @@ Status: streaming PR author retains original credit; cleanup follow-up is valida
 - Five synthetic saturated-buffer controls, 640 iterations each. At buffer size 500, Future.done calls fell from 320,000 to 1,139 (281× fewer calls, not a universal wall-clock speedup). Selected upstream tests: base 36 pass and one expected performance regression failure; head **37/37 pass**. Two byte-identical report runs, SHA-256: c20506c13da324a639244dba51f0f5209a739cf346c1e1f1218b0389393efa0f. No full Bazel/distributed suite or O(1) deque-indexing claim.
 
 Status: independent test evidence, not an upstream submission or co-authorship. The original optimization belongs to its upstream author.
+
+## Subsequent validation: DeepMind tree array subclass reconstruction
+
+[Tree PR #172](https://github.com/google-deepmind/tree/pull/172), upstream author rinnegannn. [Base 433d06c3](https://github.com/google-deepmind/tree/commit/433d06c398f18d2f2c4cc0990ee508a84fa008f8) vs [head 2c10afb7](https://github.com/google-deepmind/tree/commit/2c10afb71ea326d49188ae26b9fdc3514845d236). Native dm-tree 0.1.10 wheel, Python 3.12/Linux with exact Git-blob-verified Python source overlays.
+
+- 1,056 actual reconstruction and mapping cases per revision, all 13 available array typecodes, empty/nonempty values, nested mappings/namedtuples/proxies, and custom subclasses. The upstream patch fixes 832 built-in/inherited-standard-constructor cases and 128 custom typecode-taking cases, but breaks 96 previously working custom initializer cases.
+- Separate conservative follow-up preserves existing one-argument custom constructors when their signatures allow them, otherwise uses the built-in typecode-plus-values form. It restores all 96 prior successful cases, retains all 832 standard fixes and 64 explicitly two-argument custom fixes: 992/1,056 successful overall. **Scope limitation:** 64 ambiguous optional-two-argument custom cases pass on the original proposed head but remain unsupported in this candidate as on the base; arity alone cannot distinguish their intended semantics. This is a compatibility design trade-off for the maintainer, not universal subclass support.
+- Identical selected test module including four new focused cases: base 72 passed/5 failed, original head 74 passed/3 failed, candidate **77 passed**. Five non-array controls unchanged. Three exact report repeats, SHA-256: a52870340b2263b13f840d0d13f48258dfc98e1c7ff8b1c4c1c46cff2ccf3fd4; scoped patch SHA-256: 906c52c2f1e7eccc8495a33cf693e80cbbb51896c30e3cc93f70a3d2040c4b84, exact dry apply checked. No full native source build.
+
+Status: independently validated follow-up candidate, not submitted or merged upstream. Original patch credit remains with the upstream author.
