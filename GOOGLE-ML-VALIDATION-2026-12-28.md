@@ -65,3 +65,13 @@ Status: independent test evidence, not an upstream submission or co-authorship. 
 - Identical selected test module including four new focused cases: base 72 passed/5 failed, original head 74 passed/3 failed, candidate **77 passed**. Five non-array controls unchanged. Three exact report repeats, SHA-256: a52870340b2263b13f840d0d13f48258dfc98e1c7ff8b1c4c1c46cff2ccf3fd4; scoped patch SHA-256: 906c52c2f1e7eccc8495a33cf693e80cbbb51896c30e3cc93f70a3d2040c4b84, exact dry apply checked. No full native source build.
 
 Status: independently validated follow-up candidate, not submitted or merged upstream. Original patch credit remains with the upstream author.
+
+## Subsequent validation: Optax SAM inactive-branch numerical contamination
+
+[Optax PR #1969](https://github.com/google-deepmind/optax/pull/1969), upstream author Harshit-2118. [Base ca1031f5](https://github.com/google-deepmind/optax/commit/ca1031f592deb4cd8ba51fe73c880c1965e1cb7e) vs [head 07646717](https://github.com/google-deepmind/optax/commit/07646717947013df43b47c1815a6ca6403008a47). Exact target source and head test blobs verified on CPU JAX 0.12.2 / Optax 0.2.9 supporting modules.
+
+- 96 configurations per revision, float32/64, periods 1–3, eager/JIT, reset on/off, scheduled SGD with momentum and AdamW, nested parameters, four cycles. 3,264 compared parameter and optimizer-state leaves per revision against opaque SAM. The original stale-cache correction improves finite controls from 32/48 to 48/48 matching (rtol 2e-5, atol 2e-6).
+- Separate pre-existing bug: zero gradient only on synchronization steps can cause an unused normalized adversarial update to contain NaNs. Arithmetic branch selection leaks these into transparent SAM. Base and head both fail 48/48 zero-at-sync configurations (912 nonfinite compared leaves). A private leafwise conditional-selection follow-up preserves all 48 finite controls and fixes all 48 zero-at-sync cases, with zero nonfinite leaves.
+- Exact head test module plus 12 independent targeted regression cases: head 28 pass/12 fail; follow-up **40/40 pass**. Byte-identical report repeats SHA-256: 0e0a2a774512082b42a584b5e7e700e1eaeb4b8a224b4a7e6470f31895f6f3c1; private patch SHA-256: 3ec4a0e7ea28e474c8d674730b959d7806651587dec74e6ac74d5b8703e6d9a8 (exact dry apply verified).
+
+Scope: this prevents inactive primal contamination; it does not define normalized adversarial updates on active zero-gradient steps, and does not establish meta-gradient or accelerator behavior. No full Optax suite claim. Independent follow-up prepared, not submitted or merged upstream; original patch author retains credit.
