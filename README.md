@@ -116,7 +116,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**15 authored upstream pull requests are open, including one draft** (verified 28 December 2026, 20:56 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**15 authored upstream pull requests are open, including one draft** (verified 29 December 2026, 00:40 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
@@ -143,6 +143,10 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 - **FFmpeg Skill**: [PR #936](https://github.com/kajisho5/ffmpeg-skill/pull/936) — closed without merging the original PR. The maintainer independently incorporated the intended behavior in the v5 rewrite and credited the contribution separately below.
 
+### Recognition progress
+
+GitHub achievements visible on my profile on 29 December 2026: **Pull Shark ×2**, **Pair Extraordinaire**, **YOLO**, and **Quickdraw**. Galaxy Brain and Starstruck are not currently displayed, so I do not claim them. Progress so far: 13 merged upstream pull requests, 15 open upstream pull requests, co-author credit on FFmpeg Skill, 1 star across my own repositories (Plot3D Visualizer), and 3 followers. I will update this only when GitHub displays a new achievement or tier.
+
 ### Co-authorship and release credit
 
 - **FFmpeg Skill v5.0.0**: credited as a co-author on the [v5 main-branch commit](https://github.com/kajisho5/ffmpeg-skill/commit/b9587247e2e1eacbea8311f0f13725bb5bbaa139) and in the [official release notes](https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.0.0) for output canvas and aspect-ratio behavior. This is release/commit credit, distinct from a merged authored pull request.
@@ -152,7 +156,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 - [Magentic-UI fork PR #1](https://github.com/iiankitsingh/magentic-ui/pull/1) — merged **in my fork only**, not in Microsoft's upstream repository.
 - [Agent Cost Guard PR #2](https://github.com/iiankitsingh/agent-cost-guard/pull/2), [#3](https://github.com/iiankitsingh/agent-cost-guard/pull/3), [#4](https://github.com/iiankitsingh/agent-cost-guard/pull/4) — merged in my own repository, not counted among external merges. [Draft #5](https://github.com/iiankitsingh/agent-cost-guard/pull/5) — caller-supplied token counts; 23 Python and 13 browser-script tests passed; not merged.
 
-Status checked 28 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
+Status checked 29 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
 
 ### Research engineering and technical reviews
 
