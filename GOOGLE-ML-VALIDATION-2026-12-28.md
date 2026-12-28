@@ -45,3 +45,13 @@ Status: independently validated, not submitted upstream. Original author retains
 - Byte-identical original report SHA-256: 20eb6ac3abc7008116078d2ff80fecb0faab28a14862a14096e90c28575f3916; cleanup report: 2572e132fc1c928382ce8d40e5783c8c632e068fd38ccb92662e99fb19535a3f. Candidate patch SHA-256: a802349a3eac4350fb891098f56e799552e0671a1ee2cc2c611ee955ea944df5.
 
 Status: streaming PR author retains original credit; cleanup follow-up is validated and prepared separately, not submitted or merged upstream.
+
+## Subsequent validation: Google Grain prefetch readiness
+
+[Grain PR #1532](https://github.com/google/grain/pull/1532), upstream author Arnav66692. [Base 2aabec9e](https://github.com/google/grain/commit/2aabec9e1e6c0ac16139c948a07a25f20d07e7f2) vs [head 257cb5bb](https://github.com/google/grain/commit/257cb5bbd58c7702671605491234b935d8e8a98c). Exact source/test blobs verified; Linux Grain 0.2.19 supporting modules.
+
+- 32 deterministic schedules using actual Future transitions and pinned measurement/pop/checkpoint code: **5,760 metric observations** identical against a prefix-count oracle; completion checks reduced 24,855 → 9,282.
+- 18 actual threaded iterator scenarios with dynamic buffer size, thread count (including zero), and checkpoint rollbacks: 870 returned values and 480 metric observations unchanged. Outstanding futures were deliberately completed before the measured calls to eliminate timing ambiguity.
+- Five synthetic saturated-buffer controls, 640 iterations each. At buffer size 500, Future.done calls fell from 320,000 to 1,139 (281× fewer calls, not a universal wall-clock speedup). Selected upstream tests: base 36 pass and one expected performance regression failure; head **37/37 pass**. Two byte-identical report runs, SHA-256: c20506c13da324a639244dba51f0f5209a739cf346c1e1f1218b0389393efa0f. No full Bazel/distributed suite or O(1) deque-indexing claim.
+
+Status: independent test evidence, not an upstream submission or co-authorship. The original optimization belongs to its upstream author.
