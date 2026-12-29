@@ -267,6 +267,9 @@ The items in this review section are public research feedback and technical inve
 
 ### Independent validation research (not submitted upstream)
 
+- [SciPy resampling tolerance audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-resampling-tolerance-scale-audit.md): 396 exact permutation checks, identifying 156 disagreements with an exact oracle under the proposed tolerance floor; independent published research, not an upstream PR.
+- [JAX checkpointed-gradient CPU replication](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/jax-cpu-checkpoint-gradient-x86-replication.md): 132 mapped-gradient checks on Linux x86-64, with 20 default checkpointed cases failing and all 33 passing the diagnostic control; independent reproduction, not an upstream submission.
+
 - [Google-backed numerical and dataset validation, December 28–29](GOOGLE-ML-VALIDATION-2026-12-28.md): nineteen independent, source-pinned CPU investigations (as of 29 December 2026, 05:06 IST; ongoing) across RLax, Optax, Flax, JAX, Distrax, TensorFlow Datasets, Grain, DeepMind Tree, Etils, TimesFM and Haiku. Published portfolio research; upstream patches authored by other contributors. Not submitted, merged, or co-authored upstream. [Optax low-precision KL divergence](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/optax-kl-gradient-validation.md): independent reproduction of existing PRs #1915 and #1916, 144 fixtures per revision and 67,584 gradient-element checks; published research note, not an authored upstream PR or original discovery.
 
 ## Engineering writing
