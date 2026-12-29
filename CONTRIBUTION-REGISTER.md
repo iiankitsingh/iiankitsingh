@@ -177,6 +177,8 @@ Issue comments include technical discussions, proposals and assignment requests.
 
 ## Independent research and prepared work (not upstream submissions)
 
+- [SciPy rank-one Student t CDF audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-rank-one-student-t-cdf-audit.md): independent replication of #27377; 267/270 seeded evaluations exceeded 0.005 absolute error against the scalar interval oracle, with 30/30 normal controls passing. Not submitted upstream.
+
 - [SciPy affine Uniform CDF audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-affine-uniform-cdf-boundary-audit.md): 3,430 exact-oracle cases, with 904 baseline mismatches and all diagnostic results matching; independent research, not an upstream submission.
 
 - [SciPy resampling tolerance scale audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-resampling-tolerance-scale-audit.md): independent evaluation of PR #27239 tolerance expression; 396 exact permutation tests, 156 disagreements with the exact oracle under proposed floor; 18/18 zero-correlation controls corrected. Not submitted upstream.
