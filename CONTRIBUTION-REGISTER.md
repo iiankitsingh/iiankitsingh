@@ -177,6 +177,8 @@ Issue comments include technical discussions, proposals and assignment requests.
 
 ## Independent research and prepared work (not upstream submissions)
 
+- [JAX CPU checkpointed-gradient replication](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/jax-cpu-checkpoint-gradient-x86-replication.md): independent Linux x86-64 validation of issue #43724, 132 mapped gradients; 20/33 checkpointed failures in default mode, 0/33 in diagnostic control. Not submitted upstream.
+
 - [Optax low-precision KL validation note](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/optax-kl-gradient-validation.md): published reproducibility note, 144 cases per revision; explicitly credits the original PR authors and reviewer.
 - [pandas top-k missing-boundary validation](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/pandas-top-k-missing-boundary-validation.md): proposed correction independently evaluated on 5,728 synthetic cases and 18 focused regressions; not submitted upstream.
 - [Google-backed numerical and dataset validation](GOOGLE-ML-VALIDATION-2026-12-28.md): previously published independent validation record.
