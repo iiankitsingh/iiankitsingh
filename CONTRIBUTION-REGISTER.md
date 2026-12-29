@@ -177,6 +177,8 @@ Issue comments include technical discussions, proposals and assignment requests.
 
 ## Independent research and prepared work (not upstream submissions)
 
+- [Scikit-learn Graphical Lasso objective audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/sklearn-graphical-lasso-objective-audit.md): independent #35892 replication; all 288 reported objectives have the documented offset, all adjusted values and dual gaps match direct formulas. Not submitted upstream.
+
 - [NumPy quadratic small-root audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/numpy-quadratic-small-root-audit.md): independent #33768 replication; 4,320 root-pair evaluations across two NumPy versions, with 210/540 small-root discrepancies per version in Polynomial.roots and all 540 passing the legacy API comparison. Not submitted upstream.
 
 - [Optax generalized Dice background audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/optax-dice-background-padding-audit.md): independent replication of #1960, 360 numerical comparisons; retained-class diagnostic corrects 112 background-exclusion failures while preserving 180 retain-background controls. Not submitted upstream.
