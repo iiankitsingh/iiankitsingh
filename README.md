@@ -267,6 +267,8 @@ The items in this review section are public research feedback and technical inve
 
 ### Independent validation research (not submitted upstream)
 
+- [Optax generalized Dice background audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/optax-dice-background-padding-audit.md): independent replication of #1960, 360 numerical comparisons; retained-class diagnostic corrects 112 background-exclusion failures while preserving 180 retain-background controls. Not submitted upstream.
+
 - [SciPy Tukey tail probability audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-tukey-tail-probability-audit.md): independent replication of #27382; 26/69 numerical comparisons exceeded 1% relative error, including 18 zero estimates with positive references and a nonzero tail plateau. Not submitted upstream.
 
 - [SciPy rank-one Student t CDF audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-rank-one-student-t-cdf-audit.md): independent replication of #27377; 267/270 seeded evaluations exceeded 0.005 absolute error against the scalar interval oracle, with 30/30 normal controls passing. Not submitted upstream.
