@@ -267,6 +267,8 @@ The items in this review section are public research feedback and technical inve
 
 ### Independent validation research (not submitted upstream)
 
+- [SciPy affine Uniform CDF audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-affine-uniform-cdf-boundary-audit.md): 3,430 exact-oracle cases, with 904 baseline mismatches and all diagnostic results matching; independent research, not an upstream submission.
+
 - [SciPy resampling tolerance audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-resampling-tolerance-scale-audit.md): 396 exact permutation checks, identifying 156 disagreements with an exact oracle under the proposed tolerance floor; independent published research, not an upstream PR.
 - [JAX checkpointed-gradient CPU replication](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/jax-cpu-checkpoint-gradient-x86-replication.md): 132 mapped-gradient checks on Linux x86-64, with 20 default checkpointed cases failing and all 33 passing the diagnostic control; independent reproduction, not an upstream submission.
 
