@@ -92,7 +92,9 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ## Open-source contributions
 
-[MERGED](#merged-upstream-pull-requests) · [OPEN](#open-submitted-pull-requests) · [CLOSED](#closed-without-an-upstream-merge) · [CO-AUTHORED](#co-authorship-and-release-credit) · [REVIEWS](#research-engineering-and-technical-reviews)
+[MERGED](#merged-upstream-pull-requests) · [OPEN](#open-submitted-pull-requests) · [CLOSED](#closed-without-an-upstream-merge) · [CO-AUTHORED](#co-authorship-and-release-credit) · [REVIEWS](#research-engineering-and-technical-reviews) · [COMPLETE CONTRIBUTION REGISTER](CONTRIBUTION-REGISTER.md)
+
+**Verified register:** 41 authored PRs (30 upstream and 11 own-repository/fork), 60 distinct reviews of other authors’ PRs, two authored issues, and 21 issue-participation threads. See the register for exact links, current statuses and separately labeled unsubmitted research. Counts are not additive achievement or merge totals.
 
 ### Merged upstream pull requests
 
@@ -116,15 +118,15 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**16 authored upstream pull requests are open, including one draft** (verified 29 December 2026, 15:59 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**16 authored upstream pull requests are open, including one draft** (verified 29 December 2026, 16:03 IST). The table lists all 16 submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
 | Ai2 cached_path | [#276](https://github.com/allenai/cached_path/pull/276) — command-line resource resolver; 20 selected tests and wheel/docs build passed | Draft |
 | sktime | [#12585](https://github.com/sktime/sktime/pull/12585) — expose SqueezeHierarchy in the hierarchical transformer API reference; 19 tests and 13 doctest steps passed | Open |
 | SHAP | [#5488](https://github.com/shap/shap/pull/5488) — reproducible offline benchmark notebook using six per-class explanation curves; five Jupyter cells executed, three plots saved | Open |
-| Meta Ax | [#5389](https://github.com/meta/Ax/pull/5389) — restore scale invariance of coefficient of determination | Open; CLA signed |
-| Meta OpenZL | [#1449](https://github.com/meta/openzl/pull/1449) — Fix one-element heap overrun in parquet graph metadata arrays | Open; CLA signed |
+| Meta Ax | [#5389](https://github.com/meta/Ax/pull/5389) — restore scale invariance of coefficient of determination | Open; CLA bot requested signature, completion not verified |
+| Meta OpenZL | [#1449](https://github.com/meta/openzl/pull/1449) — Fix one-element heap overrun in parquet graph metadata arrays | Open |
 | Meta StyleX | [#2208](https://github.com/meta/stylex/pull/2208) — enable source maps in Babel transform | Open |
 | Meta Facebook iOS SDK | [#4045](https://github.com/meta/facebook-ios-sdk/pull/4045) — privacy-manifest declaration for login kit | Open |
 | Meta Facebook Android SDK | [#1427](https://github.com/meta/facebook-android-sdk/pull/1427) — preserve floating-point event value | Open |
@@ -132,7 +134,8 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | Grafana MCP | [#2011](https://github.com/grafana/mcp-grafana/pull/2011) — preserve integration query parameter | Open |
 | Hermes Agent | [#174263](https://github.com/NousResearch/hermes-agent/pull/174263) — gateway model-metadata recovery | Open |
 | Knolo Core | [#3869](https://github.com/HiveForensics-AI/knolo-core/pull/3869) — pinned local Zencoder integration and published-server smoke test | Open |
-| Microsoft PnP | [#1077](https://github.com/pnp/script-samples/pull/1077) — clarify six repeated gallery descriptions; 13 unit tests and full site build passed | Open |
+| Microsoft PnP | [#1077](https://github.com/pnp/script-samples/pull/1077) — clarify six repeated gallery descriptions; 13 unit tests and full site build passed | Open; [team acknowledgment](https://github.com/pnp/script-samples/pull/1077#issuecomment-8176360375) |
+| Microsoft CLI for Microsoft 365 | [#7758](https://github.com/pnp/cli-microsoft365/pull/7758) — Teams command documentation | Open; [team acknowledgment](https://github.com/pnp/cli-microsoft365/pull/7758#issuecomment-8176349163) |
 | Curated project lists | [#959](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/959) and [#3](https://github.com/Sameersribot/awesome-ai-agents-2027/pull/3) — submitted project listings | Open |
 
 [Browse all authored pull requests using public GitHub search](https://github.com/search?q=is%3Apr+author%3Aiiankitsingh&type=pullrequests).
@@ -156,9 +159,14 @@ GitHub achievements visible on my profile on 29 December 2026: **Pull Shark ×2*
 - [Magentic-UI fork PR #1](https://github.com/iiankitsingh/magentic-ui/pull/1) — merged **in my fork only**, not in Microsoft's upstream repository.
 - [Agent Cost Guard PR #2](https://github.com/iiankitsingh/agent-cost-guard/pull/2), [#3](https://github.com/iiankitsingh/agent-cost-guard/pull/3), [#4](https://github.com/iiankitsingh/agent-cost-guard/pull/4) — merged in my own repository, not counted among external merges. [Draft #5](https://github.com/iiankitsingh/agent-cost-guard/pull/5) — caller-supplied token counts; 23 Python and 13 browser-script tests passed; not merged.
 
+- [Concrete grouped validation PR #2](https://github.com/iiankitsingh/concrete-grouped-validation-audit/pull/2) — matched-recipe exposure study, merged in my own repository; seven tests and independent audit. [Agent Cost Guard issue #1](https://github.com/iiankitsingh/agent-cost-guard/issues/1) is closed in my repository.
+
 Status checked 29 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
 
 ### Research engineering and technical reviews
+
+- **Microsoft ONNX Runtime**: [PR #34633 review record](https://github.com/microsoft/onnxruntime/pull/34633#pullrequestreview-6516237518) — public approval-only review, no written technical findings or authorship claimed; PR remains open.
+- **JAX**: [issue #43734 benchmark discussion](https://github.com/jax-ml/jax/issues/43734#issuecomment-8099517115) — comparative Apple Silicon CPU timings with warmups and stated numerical-parity limitation; issue open. Additional verified issue participation and proposals are in the [contribution register](CONTRIBUTION-REGISTER.md).
 
 - **MemSkill / agent-memory research survey**: [maintainer-requested source review](https://github.com/YuxingLu613/awesome-agentic-evolution/pull/64#issuecomment-8138611364) — separated per-trace memory, reusable skills and learned selector parameters; clarified transfer evidence and ablation scope. [The PR author incorporated the findings](https://github.com/YuxingLu613/awesome-agentic-evolution/pull/64#issuecomment-8140586918) in commit `77a828d`; source review only, no experiments or authorship claimed.
 
