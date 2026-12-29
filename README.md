@@ -98,7 +98,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Merged upstream pull requests
 
-**13 confirmed upstream merges in 5 repositories.** These were merged by upstream maintainers, not merely submitted.
+**18 authored merged PRs total: 13 confirmed upstream merges in 5 repositories, plus 5 own-repository or fork merges.** The following 13 were merged by upstream maintainers, not merely submitted.
 
 | Project | Merged contribution |
 | --- | --- |
@@ -115,6 +115,30 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 | [Lipi Figma](https://github.com/pixel-culture/lipi-figma) | [#5](https://github.com/pixel-culture/lipi-figma/pull/5) — fractional currency and delivery-time localization regressions. |
 | [Lipi Skill](https://github.com/not-krishna/lipi-skill) | [#12](https://github.com/not-krishna/lipi-skill/pull/12) — worked Maharashtra Marathi property-search audit with format and placeholder validation. |
 | [PyGraphistry](https://github.com/graphistry/pygraphistry) | [#3084](https://github.com/graphistry/pygraphistry/pull/3084) — integer-width correction for graph path counts; [merged by upstream](https://github.com/graphistry/pygraphistry/commit/ec736151ff14967a33e2cf746a59ac615df0b095) on 28 December 2026. |
+
+#### Merged in my own repositories and forks (5)
+
+These are real merged PRs, but **not upstream contributions**.
+
+| Project | Merged PR |
+| --- | --- |
+| Magentic-UI (fork) | [#1](https://github.com/iiankitsingh/magentic-ui/pull/1) — merged in my fork only |
+| Agent Cost Guard | [#2](https://github.com/iiankitsingh/agent-cost-guard/pull/2) — remove screenshot placeholder |
+| Agent Cost Guard | [#3](https://github.com/iiankitsingh/agent-cost-guard/pull/3) — CI, citation, contributor and issue templates |
+| Agent Cost Guard | [#4](https://github.com/iiankitsingh/agent-cost-guard/pull/4) — runnable examples |
+| Concrete grouped validation | [#2](https://github.com/iiankitsingh/concrete-grouped-validation-audit/pull/2) — matched-recipe exposure study; seven tests and independent audit |
+
+#### Reviewed PRs merged by their original authors (5)
+
+These are verified review contributions on subsequently merged PRs; the PR authors retain code authorship. They do **not** add to the 18 authored merged PRs above.
+
+| Project | Merged PR | Public review |
+| --- | --- | --- |
+| Microsoft FLAML | [#1756](https://github.com/microsoft/FLAML/pull/1756) | [Validation](https://github.com/microsoft/FLAML/pull/1756#issuecomment-8124504833) |
+| XGBoost | [#13042](https://github.com/dmlc/xgboost/pull/13042) | [Validation](https://github.com/dmlc/xgboost/pull/13042#issuecomment-8117045115) |
+| FOREST | [#689](https://github.com/mikamikasuki/forest/pull/689) | [Review](https://github.com/mikamikasuki/forest/pull/689#issuecomment-8090378583) |
+| Hugging Face Accelerate | [#4680](https://github.com/huggingface/accelerate/pull/4680) | [Validation](https://github.com/huggingface/accelerate/pull/4680#issuecomment-8119309711) |
+| Hugging Face Hub | [#5668](https://github.com/huggingface/huggingface_hub/pull/5668) | [Validation](https://github.com/huggingface/huggingface_hub/pull/5668#issuecomment-8088032828) |
 
 ### Open submitted pull requests
 
@@ -154,12 +178,11 @@ GitHub achievements visible on my profile on 29 December 2026: **Pull Shark ×2*
 
 - **FFmpeg Skill v5.0.0**: credited as a co-author on the [v5 main-branch commit](https://github.com/kajisho5/ffmpeg-skill/commit/b9587247e2e1eacbea8311f0f13725bb5bbaa139) and in the [official release notes](https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.0.0) for output canvas and aspect-ratio behavior. This is release/commit credit, distinct from a merged authored pull request.
 
-### Own repositories and forks
+### Own-repository drafts and issues
 
-- [Magentic-UI fork PR #1](https://github.com/iiankitsingh/magentic-ui/pull/1) — merged **in my fork only**, not in Microsoft's upstream repository.
-- [Agent Cost Guard PR #2](https://github.com/iiankitsingh/agent-cost-guard/pull/2), [#3](https://github.com/iiankitsingh/agent-cost-guard/pull/3), [#4](https://github.com/iiankitsingh/agent-cost-guard/pull/4) — merged in my own repository, not counted among external merges. [Draft #5](https://github.com/iiankitsingh/agent-cost-guard/pull/5) — caller-supplied token counts; 23 Python and 13 browser-script tests passed; not merged.
-
-- [Concrete grouped validation PR #2](https://github.com/iiankitsingh/concrete-grouped-validation-audit/pull/2) — matched-recipe exposure study, merged in my own repository; seven tests and independent audit. [Agent Cost Guard issue #1](https://github.com/iiankitsingh/agent-cost-guard/issues/1) is closed in my repository.
+- [Agent Cost Guard draft #5](https://github.com/iiankitsingh/agent-cost-guard/pull/5) — caller-supplied token counts; 23 Python and 13 browser-script tests passed; not merged.
+- [Agent Cost Guard issue #1](https://github.com/iiankitsingh/agent-cost-guard/issues/1) is closed in my repository.
+- See the [contribution register](CONTRIBUTION-REGISTER.md) for all six open own-repository drafts and their statuses.
 
 Status checked 29 December 2026. Development work includes automated assistance; test evidence and limitations are documented in each contribution.
 
