@@ -116,7 +116,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Open submitted pull requests
 
-**15 authored upstream pull requests are open, including one draft** (verified 29 December 2026, 00:53 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
+**16 authored upstream pull requests are open, including one draft** (verified 29 December 2026, 15:59 IST). The table lists selected submissions. These are **open, not merged**; a draft is not a maintainer approval.
 
 | Project | Submitted work | Status |
 | --- | --- | --- |
@@ -145,7 +145,7 @@ I'm a software developer and open-source contributor in Navi Mumbai, with an aca
 
 ### Recognition progress
 
-GitHub achievements visible on my profile on 29 December 2026: **Pull Shark ×2**, **Pair Extraordinaire**, **YOLO**, and **Quickdraw**. Galaxy Brain and Starstruck are not currently displayed, so I do not claim them. Progress so far: 13 merged upstream pull requests, 15 open upstream pull requests, co-author credit on FFmpeg Skill, 1 star across my own repositories (Plot3D Visualizer), and 3 followers. I will update this only when GitHub displays a new achievement or tier.
+GitHub achievements visible on my profile on 29 December 2026: **Pull Shark ×2**, **Pair Extraordinaire**, **YOLO**, and **Quickdraw**. Galaxy Brain and Starstruck are not currently displayed, so I do not claim them. Progress so far: 13 merged upstream pull requests, 16 open upstream pull requests, co-author credit on FFmpeg Skill, 1 star across my own repositories (Plot3D Visualizer), and 3 followers. I will update this only when GitHub displays a new achievement or tier.
 
 ### Co-authorship and release credit
 
@@ -236,7 +236,7 @@ The items in this review section are public research feedback and technical inve
 
 ### Independent validation research (not submitted upstream)
 
-- [Google-backed numerical and dataset validation, December 28–29](GOOGLE-ML-VALIDATION-2026-12-28.md): nineteen independent, source-pinned CPU investigations (as of 29 December 2026, 05:06 IST; ongoing) across RLax, Optax, Flax, JAX, Distrax, TensorFlow Datasets, Grain, DeepMind Tree, Etils, TimesFM and Haiku. Published portfolio research; upstream patches authored by other contributors. Not submitted, merged, or co-authored upstream.
+- [Google-backed numerical and dataset validation, December 28–29](GOOGLE-ML-VALIDATION-2026-12-28.md): nineteen independent, source-pinned CPU investigations (as of 29 December 2026, 05:06 IST; ongoing) across RLax, Optax, Flax, JAX, Distrax, TensorFlow Datasets, Grain, DeepMind Tree, Etils, TimesFM and Haiku. Published portfolio research; upstream patches authored by other contributors. Not submitted, merged, or co-authored upstream. [Optax low-precision KL divergence](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/optax-kl-gradient-validation.md): independent reproduction of existing PRs #1915 and #1916, 144 fixtures per revision and 67,584 gradient-element checks; published research note, not an authored upstream PR or original discovery.
 
 ## Engineering writing
 
