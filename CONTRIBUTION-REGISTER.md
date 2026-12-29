@@ -177,6 +177,8 @@ Issue comments include technical discussions, proposals and assignment requests.
 
 ## Independent research and prepared work (not upstream submissions)
 
+- [SciPy affine Uniform CDF audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-affine-uniform-cdf-boundary-audit.md): 3,430 exact-oracle cases, with 904 baseline mismatches and all diagnostic results matching; independent research, not an upstream submission.
+
 - [SciPy resampling tolerance scale audit](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/scipy-resampling-tolerance-scale-audit.md): independent evaluation of PR #27239 tolerance expression; 396 exact permutation tests, 156 disagreements with the exact oracle under proposed floor; 18/18 zero-correlation controls corrected. Not submitted upstream.
 
 - [JAX CPU checkpointed-gradient replication](https://github.com/iiankitsingh/iiankitsingh.github.io/blob/main/research/jax-cpu-checkpoint-gradient-x86-replication.md): independent Linux x86-64 validation of issue #43724, 132 mapped gradients; 20/33 checkpointed failures in default mode, 0/33 in diagnostic control. Not submitted upstream.
